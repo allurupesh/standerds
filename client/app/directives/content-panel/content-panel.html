@@ -1,0 +1,33 @@
+
+    <div class="wrapper content-panel">
+      <div data-toggle="buttons">
+        <label class="btn btn-primary content-tab" ng-class="{'active btn-success':selectedContentType == contentType}" ng-click="tabClicked(contentType)" ng-repeat="contentType in contentTypes">
+          <input type="radio" name="options" id="option{{$index}}" autocomplete="off" checked> {{contentType.name}}
+
+          <div class="content-tab-toolbar">
+            <button class="glyph-button content-type-delete-button" ng-click="deleteContentTypeClick(contentType)">
+              <i class="glyphicon glyphicon-trash"></i>
+            </button>
+
+            <button class="glyph-button content-type-edit-button" ng-click="editContentTypeClick(contentType)">
+              <i class="glyphicon glyphicon-pencil"></i>
+            </button>
+          </div>
+        </label>
+
+        <label class="btn btn-primary  content-tab" ng-if="isUserAdmin()">
+          <input type="radio" name="options" id="addContentTypeButton" ng-click="addContentType()" autocomplete="off" checked> <i class="glyphicon glyphicon-plus"></i> Create Content Type
+        </label>
+      </div>
+
+      <div ng-show="selectedLeaf" class="tab-content">
+        <div ng-hide="editing" class="content-display" ng-bind-html="displayedContent">
+
+        </div>
+        <div ng-if="isUserAdmin() && !editing" ng-click="toggleEditing()" class="edit-prompt">
+          <h1><i class="glyphicon glyphicon-pencil"></i> Click to edit content.</h1>
+        </div>
+
+        <text-angular ng-show="editing" ng-blur="saveContent()" ng-model="displayedContent"></text-angular>
+      </div>
+    </div>

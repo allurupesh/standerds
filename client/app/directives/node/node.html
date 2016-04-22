@@ -1,0 +1,16 @@
+<div  id="{{nodeData.elementId}}" class="node" ng-class="{'leaf-node':nodeData.children == 0, 'expanded':nodeData.expanded}">
+  <div class="node-text-wrapper">
+    <label class="node-text">{{wrapFriendlyName}}</label>
+  </div>
+
+  <span ng-show="nodeData.children.length > 0" class="node-children-display">{{nodeData.children.length}}</span>
+  <span ng-hide="nodeData.children.length > 0" class="node-children-display"><i class="glyphicon glyphicon-list-alt"></i></span>
+
+  <!--<div class="node-toolbar-wrapper">-->
+    <div class="node-toolbar" ng-show="isUserAdmin()">
+      <button class="glyph-button node-delete-button" ng-show="nodeData.parent != null" ng-click="deleteButtonClick('Delete ' + nodeData.node.name); $event.stopPropagation()"><i class="glyphicon glyphicon-trash"></i></button>
+      <button class="glyph-button node-edit-button" ng-show="nodeData.parent != null" ng-click="editButtonClick(); $event.stopPropagation();"><i class="glyphicon glyphicon-pencil"></i></button>
+      <button class="glyph-button node-add-button" ng-click="addButtonClick(); $event.stopPropagation();"><i class="glyphicon glyphicon-plus"></i></button>
+    </div>
+  <!--</div>-->
+</div>

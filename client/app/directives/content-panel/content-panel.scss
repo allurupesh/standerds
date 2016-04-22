@@ -1,0 +1,80 @@
+$contentEditButtonSize:20px;
+$glyphButtonBackground:transparentize(gray, .5);
+
+.content-panel-heading{
+  position:relative;
+}
+
+.content-display{
+  position:relative;
+  min-height:50px;
+}
+
+.content-tab{
+  margin-right:10px;
+
+  .content-tab-toolbar{
+    position:absolute;
+    right:0;
+    top:0;
+    bottom:0;
+    border-radius:5px;
+    width:20px;
+    background-color:$glyphButtonBackground;
+    display:none;
+  }
+
+  &:hover{
+    .content-tab-toolbar{
+      display:block;
+    }
+  }
+}
+
+
+.content-panel{
+  background-color:#ecf0f1;
+  padding:10px;
+  height:100%;
+//  &:hover{
+//    .content-toolbar{
+//      display:block;
+//    }
+//  }
+}
+
+.content-toolbar{
+  position:absolute;
+  top:5px;
+  right:0;
+}
+
+.tab-content{
+  position:relative;
+  .edit-prompt{
+    position:absolute;
+    top:0;
+    left:0;
+    right:0;
+    bottom:0;
+    border:2px dashed black;
+    background-color: rgba(0, 0, 0, .3);
+    cursor:pointer;
+    border-radius:10px;
+
+    h1{
+      color:white;
+      width:100%;
+      text-align:center;
+      margin:0;
+      position:absolute;
+      top:10px;
+    }
+  }
+
+  &:hover{
+    .edit-prompt{
+      display:block;
+    }
+  }
+}

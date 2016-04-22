@@ -1,0 +1,19 @@
+# IntelliJ
+/.idea
+*.iml
+
+# Generated libs
+/node_modules
+/client/bower_components
+
+# Mac OS X clutter
+*.DS_Store
+
+# General
+public
+.tmp
+.sass-cache
+dist
+
+# Env
+/server/config/local.env.js

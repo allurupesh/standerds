@@ -1,0 +1,19 @@
+<div class="tree-container">
+  <div id="tree-container">
+    <div id="tree-level-{{$index}}" class="tree-row" ng-repeat="level in treeLevels">
+      <div class="tree-row-wrapper" ng-style="{ 'width' :  level.length * 150}">
+        <node class="tree-node"
+              ng-repeat="node in level"
+              node-data="node"
+              on-create="onNodeDraw"
+              ng-click="onNodeClick(node)"
+              add-child="addChildClick"
+              on-delete="onDeleteClick"
+              ng-class="{'last-row-node':$parent.$last, 'selected':selectedLeafNode == node}">
+        </node>
+
+        <!--<div ng-if="$last" id="bottom-anchor"/>-->
+      </div>
+    </div>
+  </div>
+</div>

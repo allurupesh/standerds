@@ -1,0 +1,80 @@
+// Colors
+// --------------------------------------------------
+
+$btnText:                           #fff;
+$btnTextAlt:                        #000;
+
+
+h1, h3 {
+  text-shadow: 1px 1px #000;
+}
+
+.landing-page-wrapper{
+  //background-image: url("/assets/images/iStock_construction.jpg");
+  background-color:transparentize(#d2a26c, .2);
+  background-attachment: fixed;
+  height:100%;
+  margin:0;
+  width:100%;
+
+}
+
+.sample-tree-wrapper{
+  background-color: rgba(0,0,0,.3);
+  padding:10px;
+  border-radius:10px;
+  margin-bottom:40px;
+  min-height: 420px;
+}
+
+.sample-tree{
+  width: 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url("/assets/images/kishore_tree_sample.png");
+  background-size: contain;
+  height: 360px;
+
+}
+
+.landing-page-title{
+  width:100%;
+  position:relative;
+  display:table;
+
+  .title-text{
+    color:white;
+    display:table-cell;
+    vertical-align: middle;
+    font-family:Arial, Helvetica, sans-serif;
+
+    h1{
+      text-transform: uppercase;
+    }
+  }
+}
+
+.sign-up-panel{
+  background-color: rgba(0,0,0,.3);
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 40px;
+  border: none;
+  color: white;
+  min-height: 420px;
+
+  .panel-heading{
+    background: none;
+  }
+
+  .panel-footer{
+    background:none;
+  }
+}
+
+.background-video{
+  z-index:-1;
+  position: absolute;
+  width:100%;
+  height:100%;
+}

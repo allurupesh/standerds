@@ -1,0 +1,11 @@
+a {
+  color: #80cafc;
+}
+
+a:hover {
+  cursor:pointer;
+}
+
+.has-error .help-block, .has-error .control-label, .has-error .radio, .has-error .checkbox, .has-error .radio-inline, .has-error .checkbox-inline {
+  color: #8B3131;
+}

@@ -1,0 +1,33 @@
+{
+  "name": "kishore-web",
+  "version": "0.0.0",
+  "dependencies": {
+    "angular": ">=1.3.*",
+    "json3": "~3.3.1",
+    "es5-shim": "~3.0.1",
+    "jquery": "~1.11.0",
+    "bootstrap-sass-official": "~3.1.1",
+    "bootstrap": "latest",
+    "angular-resource": ">=1.2.*",
+    "angular-cookies": ">=1.2.*",
+    "angular-sanitize": ">=1.2.*",
+    "angular-bootstrap": "~0.11.0",
+    "font-awesome": ">=4.1.0",
+    "lodash": "~2.4.1",
+    "angular-ui-router": "~0.2.10",
+    "jsPlumb": "latest",
+    "angular-xeditable": "latest",
+    "jquery.scrollTo": "latest",
+    "textAngular": "latest",
+    "angular-dialog-service": "4.2.0",
+    "toastr": "latest",
+    "angular-validation-match": "latest"
+  },
+  "devDependencies": {
+    "angular-mocks": ">=1.2.*",
+    "angular-scenario": ">=1.2.*"
+  },
+  "resolutions": {
+    "angular": "1.5.5"
+  }
+}

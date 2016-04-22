@@ -1,0 +1,81 @@
+$circleFillColor: #b0c4de;
+$circleStrokeColor: steelblue;
+$backgroundColor:#BDC3C7;
+
+#tree-container{
+  //width: 100%;
+  position:relative;
+
+  //NOTE: adding a background color seems to upset the connection drawing
+  background-color: $backgroundColor;
+}
+
+.tree-level-row{
+  width:100%;
+}
+
+.odd-tree-row{
+  background-color: darken($backgroundColor, 20%);
+}
+
+.tree-row-wrapper{
+  margin-left:auto;
+  margin-right:auto;
+}
+
+.tree-row {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center; 
+}
+
+.tree-node{
+  display:inline-block;
+  margin-left: 5px;
+  margin-right: 5px;
+  z-index:2;
+}
+
+.node text {
+  font: 14px sans-serif;
+  transition:fill-opacity .7s;
+  cursor: pointer;
+
+  &.hidden{
+    fill-opacity:0;
+  }
+
+  &.displayed{
+    fill-opacity:1;
+  }
+}
+
+._jsPlumb_connector{
+  z-index: 1;
+}
+
+.aLabel {
+  -webkit-transition: background-color 0.25s ease-in;
+  -moz-transition: background-color 0.25s ease-in;
+  transition: background-color 0.25s ease-in;
+}
+
+.aLabel._jsPlumb_hover, ._jsPlumb_source_hover, ._jsPlumb_target_hover {
+  background-color: #1e8151;
+  color: white;
+}
+
+.aLabel {
+  background-color: white;
+  opacity: 0.8;
+  padding: 0.3em;
+  border-radius: 0.5em;
+  border: 1px solid #346789;
+  cursor: pointer;
+}
+
+
+//path {
+//  cursor: pointer;
+//  fill: #34495e;
+//}

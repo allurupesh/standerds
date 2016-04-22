@@ -1,0 +1,21 @@
+<div class="topic-panel">
+  <div class="topic-container" >
+      <div class="topic-tab" ng-class="{'selected-topic':(selectedTopic == topic)}" ng-repeat="topic in topics">
+        <div class="topic-tab-text-wrapper" ng-click="topicTabClick(topic)">
+          <label class="topic-tab-text">{{topic.name}}</label>
+        </div>
+
+        <div ng-show="isUserAdmin()"  class="topic-toolbar">
+          <button class="glyph-button topic-delete-button" ng-click="deleteTopicClick(topic)">
+            <i class="glyphicon glyphicon-trash"></i>
+          </button>
+
+          <button class="glyph-button topic-edit-button" ng-click="editButtonClick(topic)">
+            <i class="glyphicon glyphicon-pencil"></i>
+          </button>
+        </div>
+      </div>
+
+    <button class="btn btn-success" ng-if="isUserAdmin()" ng-click="addTopicClick()"><i class="glyphicon glyphicon-plus"></i></button>
+  </div>
+</div>

@@ -1,0 +1,97 @@
+$topicTabBackground:#e67e22;
+$selectedBorderColor:#d35400;
+$backgroundColor:#bdc3c7;
+$hoverTextColor:#ecf0f1;
+
+$topicTabWidth:180px;
+$topicTabPadding:10px;
+$topicTabHeight:70px;
+
+.topic-container{
+  padding:10px;
+  overflow-y:scroll;
+  background-color:#ecf0f1;
+  height:100%;
+}
+
+.topic-tab-edittext{
+  font-size: 8pt;
+  width: $topicTabWidth - 2*$topicTabPadding !important;
+}
+
+.topic-tab {
+  height:$topicTabHeight;
+  cursor: pointer;
+  background-color:$topicTabBackground;
+  margin-bottom: 10px;
+  padding:$topicTabPadding;
+  border-radius: 5px;
+  position:relative;
+  width:100%;
+  margin-left: auto;
+  margin-right: auto;
+
+  .topic-toolbar{
+    position:absolute;
+    height:$topicTabHeight;
+    right:0;
+    //left: $topicTabWidth + 2 * $topicTabPadding;
+    top:0;
+    width:20px;
+    display:none; //NOTE: only shows on hover
+    background-color:transparentize(gray, .5);
+    border-radius:5px;
+  }
+
+  &.selected-topic{
+    background-color: #2ecc71;
+//    border:solid $selectedBorderColor 4px;
+//    padding:0;
+
+    &:hover{
+      background-color: darken(#2ecc71, 10%);
+    }
+    .topic-tab-text-wrapper{
+      .topic-tab-text{
+
+      }
+    }
+  }
+
+  .topic-delete-button{
+//    position:absolute;
+//    bottom:0;
+//    right:0;
+//    display:none;
+  }
+
+  &:hover{
+    background-color:$selectedBorderColor;
+
+    .topic-toolbar{
+      display:block;
+    }
+
+    .topic-tab-text-wrapper{
+
+      .topic-tab-text{
+        color:$hoverTextColor;
+      }
+    }
+  }
+
+  .topic-tab-text-wrapper{
+
+    .topic-tab-text{
+      width:$topicTabWidth - 2 * $topicTabPadding;
+      text-align: center;
+      color:white;
+      font-size: 9pt;
+      display:table-cell;
+      vertical-align: middle;
+      height:$topicTabHeight - 2* $topicTabPadding;
+
+      cursor: pointer;
+    }
+  }
+}
