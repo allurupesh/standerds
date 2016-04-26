@@ -1,7 +1,7 @@
 'use strict';
 
 angular.module('kishoreWebApp')
-    .directive('d3Tree', ['$window', '$http', '$timeout', 'Auth', function ($window, $http, $timeout, Auth) {
+    .directive('d3Tree', ['$window', '$http', '$timeout', function ($window, $http, $timeout) {
     return {
       templateUrl: 'app/directives/d3-tree/d3-tree.html',
       restrict: 'E',
@@ -16,8 +16,6 @@ angular.module('kishoreWebApp')
       link: function (scope, element, attrs) {
         //SUMMARY: This contains the presented tree "levels"...aka displayed children depth.
         scope.treeLevels = []
-        scope.isUserLoggedIn = Auth.isLoggedIn;
-        scope.isUserAdmin = Auth.isAdmin;
 
         function clearData(){
           console.log("+ clearData")

@@ -1,7 +1,7 @@
 'use strict';
 
 angular.module('kishoreWebApp')
-  .directive('node', ['$timeout', 'Modal', 'dialogs', '$http', 'Auth', function ($timeout, Modal, dialogs, $http, Auth) {
+  .directive('node', ['$timeout', 'Modal', 'dialogs', '$http', function ($timeout, Modal, dialogs, $http) {
     return {
       templateUrl: 'app/directives/node/node.html',
       restrict: 'EA',
@@ -18,9 +18,6 @@ angular.module('kishoreWebApp')
             scope.onCreate()(scope.nodeData)
           })
         }
-
-        scope.isUserLoggedIn = Auth.isLoggedIn;
-        scope.isUserAdmin = Auth.isAdmin;
 
         var find = "/"
         var re = new RegExp(find, 'g');

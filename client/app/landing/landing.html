@@ -17,33 +17,15 @@
 
 
   <div class="row" style="height:70%;">
-    <div class="" ng-class="{'col-sm-offset-1 col-sm-5':!isLoggedIn(), 'col-sm-offset-3 col-sm-6':isLoggedIn()}">
+    <div class="" class="col-sm-offset-1 col-sm-offset-3 col-sm-6">
       <div class="sample-tree-wrapper">
-        <a  ng-href="{{isLoggedIn()?'/main':''}}">
+        <a  ng-href="/main">
           <div class="sample-tree" ></div>
         </a>
 
       </div>
     </div>
     <div class="col-sm-offset-0 col-sm-5">
-      <div class="panel panel-default sign-up-panel" ng-hide="isLoggedIn()">
-        <div class="panel-heading" style="height:45px;">
-          <div class="btn-group" data-toggle="buttons">
-            <label class="btn btn-default" ng-class="{'active':!loginSelected}" ng-click="loginSelected = false">
-              <input type="radio" name="options" id="option1" autocomplete="off" checked> Sign Up
-            </label>
-
-            <label class="btn btn-default" ng-class="{'active':loginSelected}" ng-click="loginSelected = true">
-              <input type="radio" name="options" id="option2" autocomplete="off" checked> Sign In
-            </label>
-          </div>
-        </div>
-
-        <div class="panel-body" >
-          <sign-up ng-hide="loginSelected"></sign-up>
-          <sign-in ng-show="loginSelected"></sign-in>
-        </div>
-
         <div class="panel-footer">
           <p style="width:100%; text-align:center;">Contact: <a href="mailto:rfi@standerds.com?Subject=Web%20Contact" target="_top">RFI@standerds.com</a></p>
         </div>

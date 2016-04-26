@@ -12,12 +12,9 @@ module.exports = function(app) {
   app.use('/api/contentTypes', require('./api/contentType'));
   app.use('/api/contents', require('./api/content'));
   app.use('/api/nodes', require('./api/node'));
-  app.use('/api/users', require('./api/user'));
-
-  app.use('/auth', require('./auth'));
 
   // All undefined asset or api routes should return a 404
-  app.route('/:url(api|auth|components|app|bower_components|assets)/*')
+  app.route('/:url(api|components|app|bower_components|assets)/*')
    .get(errors[404]);
 
   // All other routes should redirect to the index.html

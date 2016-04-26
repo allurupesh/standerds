@@ -1,7 +1,7 @@
 'use strict';
 
 angular.module('kishoreWebApp')
-  .directive('topicPanel', function ($http, dialogs, Auth) {
+  .directive('topicPanel', function ($http, dialogs) {
     return {
       templateUrl: 'app/directives/topic-panel/topic-panel.html',
       restrict: 'E',
@@ -9,9 +9,6 @@ angular.module('kishoreWebApp')
         onTopicSelected: '&'
       },
       link: function (scope, element, attrs) {
-        scope.isUserLoggedIn = Auth.isLoggedIn;
-        scope.isUserAdmin = Auth.isAdmin;
-
         $http.get('/api/nodes', {params: {parentId: '', sortBy: 'name'}}).success(function(nodes) {
           scope.topics = nodes;
         });

@@ -1,7 +1,7 @@
 'use strict';
 
 angular.module('kishoreWebApp')
-  .directive('contentPanel', function ($http, dialogs, Auth) {
+  .directive('contentPanel', function ($http, dialogs) {
     return {
       templateUrl: 'app/directives/content-panel/content-panel.html',
       restrict: 'E',
@@ -10,8 +10,6 @@ angular.module('kishoreWebApp')
         selectedLeaf: '=' //The currently selected leaf node. Can be null/undefined.
       },
       link: function (scope, element, attrs) {
-        scope.isUserLoggedIn = Auth.isLoggedIn;
-        scope.isUserAdmin = Auth.isAdmin;
         scope.editing = false //flag indicating whether editing mode is engaged.
         scope.selectedContentType = null //the selected content type, can be null
 
