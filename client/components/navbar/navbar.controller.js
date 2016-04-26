@@ -9,6 +9,13 @@ angular.module('kishoreWebApp')
 
     $scope.isCollapsed = true;
 
+    // handle dashboard button
+    $scope.showDB = false;
+
+    if ($location.path().length > 1) {
+      $scope.showDB = true;
+    }
+
     $scope.isActive = function(route) {
       return route === $location.path();
     };
