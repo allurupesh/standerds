@@ -25,6 +25,32 @@ body{
   }
 }
 
+.navbar-nav > li > a, .navbar-brand {
+    padding-top:5px !important; padding-bottom:0 !important;
+    height: 38px;
+}
+.navbar {min-height:38px !important;}
+
+.landing-btn {
+	padding: 4px 10px;
+	margin-top: 4px;
+	border-radius: 5px;
+  margin-right: 12px;
+}
+
+.navbar-center
+{
+   position: absolute;
+   width: 100%;
+   left: 0;
+   text-align: center;
+   margin: auto;
+}
+
+.navbar-brand{
+   float:none;
+}
+
 // Component styles are injected through grunt
 // injector
 @import 'directives/content-panel/content-panel.scss';
