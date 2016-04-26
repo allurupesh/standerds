@@ -19,7 +19,7 @@ $panelBackgroundColor:#bdc3c7;
   position: absolute;
 
   height:100%;
-  top: 60px;
+  top: 40px;
   left:0;
   right:0;
   //height:100%;
@@ -86,10 +86,10 @@ d3-tree{
   overflow: auto;
   //height:600px;
   background-color: $panelBackgroundColor;
-  width:84%;
-  height:85%;
+  width:85%;
+  height:70.5%;
   position:absolute;
-  top: 10px;
+  top: 5px;
   right:10px;
   z-index: 1;
 }
@@ -97,7 +97,7 @@ d3-tree{
 .topic-panel{
   width:13%;
   position:absolute;
-  top:10px;
+  top:5px;
   left:10px;
   bottom:10px;
   min-width:100px;
@@ -105,8 +105,8 @@ d3-tree{
 }
 
 content-panel{
-  width: 84%;
-  height: 12%;
+  width: 85%;
+  height: 27%;
   position: absolute;
   bottom: 10px;
   right:10px;
