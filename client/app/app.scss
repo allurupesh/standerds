@@ -27,13 +27,9 @@ body{
 
 // Component styles are injected through grunt
 // injector
-@import 'account/login/login.scss';
-@import 'admin/admin.scss';
 @import 'directives/content-panel/content-panel.scss';
 @import 'directives/d3-tree/d3-tree.scss';
 @import 'directives/node/node.scss';
-@import 'directives/sign-in/sign-in.scss';
-@import 'directives/sign-up/sign-up.scss';
 @import 'directives/topic-panel/topic-panel.scss';
 @import 'landing/landing.scss';
 @import 'main/main.scss';
