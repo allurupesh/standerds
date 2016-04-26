@@ -1,7 +1,4 @@
 <div ng-include="'components/navbar/navbar.html'"></div>
-
-<video class="background-video" src="../../assets/images/demovideo.mp4" type="video/mp4" autoplay loop></video>
-
 <div class="container landing-page-wrapper">
 
 
@@ -16,20 +13,13 @@
   </div>
 
 
-  <div class="row" style="height:70%;">
-    <div class="" class="col-sm-offset-1 col-sm-offset-3 col-sm-6">
-      <div class="sample-tree-wrapper">
-        <a  ng-href="/main">
-          <div class="sample-tree" ></div>
-        </a>
-
-      </div>
+  <div class="row" style="height:90%;">
+    <div>
+        <div class="topic-tab" ng-repeat="topic in topics">
+          <div class="topic-tab-text-wrapper" ng-click="topicTabClick(topic)">
+            <a ui-sref="{{topic.url}}({ id : topic.node._id})"><label class="topic-tab-text">{{topic.node.name}}</label></a>
+          </div>
+        </div> 
     </div>
-    <div class="col-sm-offset-0 col-sm-5">
-        <div class="panel-footer">
-          <p style="width:100%; text-align:center;">Contact: <a href="mailto:rfi@standerds.com?Subject=Web%20Contact" target="_top">RFI@standerds.com</a></p>
-        </div>
-      </div>
-    </div>
-  </div>
+    
 </div>

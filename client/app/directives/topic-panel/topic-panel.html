@@ -1,6 +1,6 @@
 <div class="topic-panel">
   <div class="topic-container" >
-      <div class="topic-tab" ng-class="{'selected-topic':(selectedTopic == topic)}" ng-repeat="topic in topics">
+      <div class="topic-tab" ng-class="{'selected-topic':(selectedTopic ? selectedTopic == topic : $first)}" ng-repeat="topic in topics">
         <div class="topic-tab-text-wrapper" ng-click="topicTabClick(topic)">
           <label class="topic-tab-text">{{topic.name}}</label>
         </div>

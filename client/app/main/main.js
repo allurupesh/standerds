@@ -6,6 +6,7 @@ angular.module('kishoreWebApp')
       .state('main', {
         url: '/main',
         templateUrl: 'app/main/main.html',
-        controller: 'MainCtrl'
+        controller: 'MainCtrl',
+        params : { id : null }
       });
   });

@@ -1,12 +1,22 @@
 'use strict';
 
 angular.module('kishoreWebApp')
-  .controller('MainCtrl', function ($scope,$location) {
+  .controller('MainCtrl', function ($scope,$location,$stateParams,$http) {
     var path = $location.path()
     var normalized = path.toLowerCase();
 
     $scope.nodes = [];
     $scope.topics = [];
+
+    // node id to be displayed
+    $scope.id = $stateParams.id;
+
+    // find the node
+    if ($scope.id) {
+      $http.get('/api/nodes/' + $scope.id).success(function(node) {
+            $scope.treeData = node; // set tree data to returned node
+      });      
+    }
 
     $scope.onLeafSelected = function(selectedNode) {
       $scope.selectedNode = selectedNode;
@@ -16,4 +26,5 @@ angular.module('kishoreWebApp')
       $scope.treeData = rootNode
       $scope.selectedNode = null
     }
+
   });
