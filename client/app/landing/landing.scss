@@ -85,8 +85,44 @@ h1, h3 {
   width : 250px;
   height: 75px; 
   margin-left: 10px;
-  border: 1px solid #404040;
+  border: 3px solid #404040;
   background-color: #CCC;
   margin: 0 auto;
   text-align:center;
 }
+
+.main-topic {
+  height:$topicTabHeight;
+  cursor: pointer;
+  background-color:$topicTabBackground;
+  margin-bottom: 10px;
+  padding:$topicTabPadding;
+  border-radius: 5px;
+  position:relative;
+  margin-left: auto;
+  margin-right: 20px;
+  color: white;
+  border: 2px solid #efefef;
+  
+  .topic-tab-text-wrapper{
+    .topic-tab-text{
+      width:100%;
+      text-align: center;
+      color:white;
+      font-size: 9pt;
+      display:table-cell;
+      vertical-align: middle;
+      height:$topicTabHeight - 2* $topicTabPadding;
+      cursor: pointer;
+    }
+  }
+}
+
+.hoverColor {
+  background-color : #404040;
+}
+
+.origColor {
+  background-color : #e67e22;
+}
+

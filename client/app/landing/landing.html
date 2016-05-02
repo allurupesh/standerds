@@ -2,24 +2,94 @@
 <div class="container landing-page-wrapper">
 
 
-  <div class="row" style="height:30%;">
-    <div class="text-center landing-page-title" style="height:100%;">
-      <div class="title-text">
-        <h1>Standerds</h1>
+<div class="row" style="height:30%;">
+  <div class="text-center landing-page-title" style="height:100%;">
+    <div class="title-text">
+      <h1>Standerds</h1>
 
-        <h3>a structured and specific search tool for standards</h3>
-      </div>
+      <h3>a structured and specific search tool for standards</h3>
     </div>
   </div>
+</div>
 
-
-  <div class="row" style="height:90%;">
-    <div>
+<div class="row col-md-offset-3" style="height:10%">
+    <div class="main-topic col-md-3" ng-repeat="topic in topics" ng-click="checkUrl(topic)">
+      <div class="topic-tab-text-wrapper col-md-1" ng-click="topicTabClick(topic)">
+        <a ui-sref="{{topic.url}}({ id : topic.node._id})" style="text-decoration:none;"><label class="topic-tab-text">{{topic.node.name}}</label></a>
+      </div>
+    </div> 
+</div>
+<!--
+<div class="row col-md-offset-3" style="height:10%">
+    <div class="col-md-3">
         <div class="topic-tab" ng-repeat="topic in topics">
           <div class="topic-tab-text-wrapper" ng-click="topicTabClick(topic)">
-            <a ui-sref="{{topic.url}}({ id : topic.node._id})"><label class="topic-tab-text">{{topic.node.name}}</label></a>
+            <a ui-sref="{{topic.url}}({ id : topic.node._id})" style="text-decoration:none;"><label class="topic-tab-text">{{topic.node.name}}</label></a>
           </div>
         </div> 
     </div>
-    
+    <div class="col-md-3">
+        <div class="topic-tab" ng-repeat="topic in topics">
+          <div class="topic-tab-text-wrapper" ng-click="topicTabClick(topic)">
+            <a ui-sref="{{topic.url}}({ id : topic.node._id})" style="text-decoration:none;"><label class="topic-tab-text">{{topic.node.name}}</label></a>
+          </div>
+        </div> 
+    </div>
+    <div class="col-md-3">
+        <div class="topic-tab" ng-repeat="topic in topics">
+          <div class="topic-tab-text-wrapper" ng-click="topicTabClick(topic)">
+            <a ui-sref="{{topic.url}}({ id : topic.node._id})" style="text-decoration:none;"><label class="topic-tab-text">{{topic.node.name}}</label></a>
+          </div>
+        </div> 
+    </div>        
 </div>
+-->
+<!--
+<div class="row col-md-offset-3" style="height:10%"" style="height:10%">
+    <div class="col-md-3">
+        <div class="topic-tab" ng-repeat="topic in topics">
+          <div class="topic-tab-text-wrapper" ng-click="topicTabClick(topic)">
+            <a ui-sref="{{topic.url}}({ id : topic.node._id})" style="text-decoration:none;"><label class="topic-tab-text">{{topic.node.name}}</label></a>
+          </div>
+        </div> 
+    </div>
+    <div class="col-md-3">
+        <div class="topic-tab" ng-repeat="topic in topics">
+          <div class="topic-tab-text-wrapper" ng-click="topicTabClick(topic)">
+            <a ui-sref="{{topic.url}}({ id : topic.node._id})" style="text-decoration:none;"><label class="topic-tab-text">{{topic.node.name}}</label></a>
+          </div>
+        </div> 
+    </div>
+    <div class="col-md-3">
+        <div class="topic-tab" ng-repeat="topic in topics">
+          <div class="topic-tab-text-wrapper" ng-click="topicTabClick(topic)">
+            <a ui-sref="{{topic.url}}({ id : topic.node._id})" style="text-decoration:none;"><label class="topic-tab-text">{{topic.node.name}}</label></a>
+          </div>
+        </div> 
+    </div>        
+</div>
+
+<div class="row col-md-offset-3" style="height:10%"" style="height:10%">
+    <div class="col-md-3">
+        <div class="topic-tab" ng-repeat="topic in topics">
+          <div class="topic-tab-text-wrapper" ng-click="topicTabClick(topic)">
+            <a ui-sref="{{topic.url}}({ id : topic.node._id})" style="text-decoration:none;"><label class="topic-tab-text">{{topic.node.name}}</label></a>
+          </div>
+        </div> 
+    </div>
+    <div class="col-md-3">
+        <div class="topic-tab" ng-repeat="topic in topics">
+          <div class="topic-tab-text-wrapper" ng-click="topicTabClick(topic)">
+            <a ui-sref="{{topic.url}}({ id : topic.node._id})" style="text-decoration:none;"><label class="topic-tab-text">{{topic.node.name}}</label></a>
+          </div>
+        </div> 
+    </div>
+    <div class="col-md-3">
+        <div class="topic-tab" ng-repeat="topic in topics">
+          <div class="topic-tab-text-wrapper" ng-click="topicTabClick(topic)">
+            <a ui-sref="{{topic.url}}({ id : topic.node._id})" style="text-decoration:none;"><label class="topic-tab-text">{{topic.node.name}}</label></a>
+          </div>
+        </div> 
+    </div>        
+</div>
+-->
