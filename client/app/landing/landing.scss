@@ -94,7 +94,6 @@ h1, h3 {
 
 .main-topic {
   height:$mainTopicHeight;
-  cursor: pointer;
   background-color:$topicTabBackground;
   margin-bottom: 10px;
   padding:$topicTabPadding;
@@ -104,12 +103,13 @@ h1, h3 {
   margin-right: 20px;
   color: white;
   border: 2px solid #efefef;
+  background: linear-gradient(-270deg, #FFA07A, #e67e22);
   .topic-tab-text-wrapper{
     .topic-tab-text{
       width:100%;
       text-align: center;
       color:white;
-      font-size: 9pt;
+      font-size: 11pt;
       display:table-cell;
       vertical-align: middle;
       height:$topicTabHeight - 2* $topicTabPadding;
@@ -117,14 +117,15 @@ h1, h3 {
     }
   }
 
+
   .main-topic-text-wrapper{
     margin-left: 3%;
     margin-top: 1%;
     .main-topic-tab-text{
       width:$topicTabWidth - 2 * $topicTabPadding;
       text-align: center;
-      color:white;
-      font-size: 9pt;
+      color:#404040;
+      font-size: 11pt;
       display:table-cell;
       vertical-align: middle;
       height:$topicTabHeight - 2* $topicTabPadding;
@@ -139,6 +140,16 @@ h1, h3 {
 
 .origColor {
   background-color : #e67e22;
+}
+
+
+.topic-header {
+  font-weight: 600;
+  color: #404040;
+  background-color: #CCC;
+  padding: 5px;
+  border-bottom: 1px solid #fff;
+  background: linear-gradient(90deg, #fff, #CCC);
 }
 
 

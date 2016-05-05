@@ -1,0 +1,8 @@
+<div ng-include="'components/navbar/navbar.html'"></div>
+
+<div class="main-wrapper">
+	<topic-panel ng-show="false" on-topic-selected="onTopicSelected"></topic-panel>
+  <d3-tree ng-show="true" node-width="20" tree-data="treeData" node-name-field="name" children-field="children" animation-duration="300" on-leaf-selected="onLeafSelected" class="full-d3">
+  </d3-tree>
+  <content-panel ng-show="true" topic-node-data="treeData" selected-leaf="selectedNode" class="full-content"></content-panel>
+</div>

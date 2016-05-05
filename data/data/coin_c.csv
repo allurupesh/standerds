@@ -1,0 +1,584 @@
+SCOPE OF GUIDANCE,Description,"The Financial Crimes Enforcement Network (""FinCEN"") is issuing this interpretive guidance to clarify the applicability of the regulations implementing the Bank Secrecy Act (""BSA"") to persons creating, obtaining, distributing, exchanging, accepting, or transmitting virtual currencies.1 Such persons are referred to in this guidance as ""users,"" ""administrators,"" and ""exchangers,"" all as defined below.2 This guidance refers to the participants in generic virtual currency arrangements, using the terms ""user,"" ""exchanger,"" and ""administrator.""6 
+1 FinCEN is issuing this guidance under its authority to administer the Bank Secrecy Act. See Treasury Order 180-01 (March 24, 2003). This guidance explains only how FinCEN characterizes certain activities involving virtual currencies under the Bank Secrecy Act and FinCEN regulations. It should not be interpreted as a statement by FinCEN about the extent to which those activities comport with other federal or state statutes, rules, regulations, or orders. 
+2 FinCEN's regulations define ""person"" as ""an individual, a corporation, a partnership, a trust or estate, a joint stock company, an association, a syndicate, joint venture, or other unincorporated organization or group, an Indian Tribe (as that term is defined in the Indian Gaming Regulatory Act), and all entities cognizable as legal personalities."" 31 CFR § 1010.100(mm). 
+6 These terms are used for the exclusive purpose of this regulatory guidance. Depending on the type and combination of a person's activities, one person may be acting in more than one of these capacities. 
+"
+BACKGROUND ON VIRTUAL CURRENCY,Description,"On July 21, 2011, FinCEN published a Final Rule amending definitions and other regulations relating to money services businesses (""MSBs"").4 Among other things, the MSB Rule amends the definitions of dealers in foreign exchange (formerly referred to as ""currency dealers and exchangers"") and money transmitters. On July 29, 2011, FinCEN published a Final Rule on Definitions and Other Regulations Relating to Prepaid Access (the ""Prepaid Access Rule"").5 This guidance explains the regulatory treatment under these definitions of persons engaged in virtual currency transactions.
+4 Bank Secrecy Act Regulations - Definitions and Other Regulations Relating to Money Services Businesses, 76 FR 43585 (July 21, 2011) (the ""MSB Rule""). This defines an MSB as ""a person wherever located doing business, whether or not on a regular basis or as an organized or licensed business concern, wholly or in substantial part within the United States, in one or more of the capacities listed in paragraphs (ff)(1) through (ff)(7) of this section. This includes but is not limited to maintenance of any agent, agency, branch, or office within the United States."" 31 CFR § 1010.100(ff). 
+5 Final Rule - Definitions and Other Regulations Relating to Prepaid Access, 76 FR 45403 (July 29, 2011)
+"
+CURRENCY vs VIRTUAL CURRENCY,Description,"FinCEN's regulations define currency (also referred to as ""real"" currency) as ""the coin and paper money of the United States or of any other country that [i] is designated as legal tender and that [ii] circulates and [iii] is customarily used and accepted as a medium of exchange in the country of issuance.""3 In contrast to real currency, ""virtual"" currency is a medium of exchange that operates like a currency in some environments, but does not have all the attributes of real currency. In particular, virtual currency does not have legal tender status in any jurisdiction. This guidance addresses ""convertible"" virtual currency. This type of virtual currency either has an equivalent value in real currency, or acts as a substitute for real currency.
+3 31 CFR § 1010.100(m). 
+"
+USER (OF VIRTUAL CURRENCY),Description,"A user is a person that obtains virtual currency to purchase goods or services.7
+7 How a person engages in ""obtaining"" a virtual currency may be described using any number of other terms, such as ""earning,"" ""harvesting,"" ""mining,"" ""creating,"" ""auto-generating,"" ""manufacturing,"" or ""purchasing,"" depending on the details of the specific virtual currency model involved. For purposes of this guidance, the label applied to a particular process of obtaining a virtual currency is not material to the legal characterization under the BSA of the process or of the person engaging in the process.
+"
+EXCHANGER (OF VIRTUAL CURRENCY),Description,"An exchanger is a person engaged as a business in the exchange of virtual currency for real currency, funds, or other virtual currency."
+ADMINISTRATOR (OF VIRTUAL CURRENCY),Description,"An administrator is a person engaged as a business in issuing (putting into circulation) a virtual currency, and who has the authority to redeem (to withdraw from circulation) such virtual currency."
+USERS,Description,"A user of virtual currency is not an MSB under FinCEN's regulations and therefore is not subject to MSB registration, reporting, and recordkeeping regulations.
+A user who obtains convertible virtual currency and uses it to purchase real or virtual goods or services is not an MSB under FinCEN's regulations.8 Such activity, in and of itself, does not fit within the definition of ""money transmission services"" and therefore is not subject to FinCEN's registration, reporting, and recordkeeping regulations for MSBs.9
+8 As noted above, this should not be interpreted as a statement about the extent to which the user's activities comport with other federal or state statutes, rules, regulations, or orders. For example, the activity may still be subject to abuse in the form of trade-based money laundering or terrorist financing. The activity may follow the same patterns of behavior observed in the ""real"" economy with respect to the purchase of ""real"" goods and services, such as systematic over- or under-invoicing or inflated transaction fees or commissions. 
+9 31 CFR § 1010.100(ff)(1-7). 
+"
+EXCHANGERS/ADMINSITRATORS,Description,"An administrator or exchanger is an MSB under FinCEN's regulations, specifically, a money transmitter, unless a limitation to or exemption from the definition applies to the person. An administrator or exchanger is not a provider or seller of prepaid access, or a dealer in foreign exchange, under FinCEN's regulations.
+An administrator or exchanger that (1) accepts and transmits a convertible virtual currency or (2) buys or sells convertible virtual currency for any reason is a money transmitter under FinCEN's regulations, unless a limitation to or exemption from the definition applies to the person.10 FinCEN's regulations define the term ""money transmitter"" as a person that provides money transmission services, or any other person engaged in the transfer of funds. The term ""money transmission services"" means ""the acceptance of currency, funds, or other value that substitutes for currency from one person and the transmission of currency, funds, or other value that substitutes for currency to another location or person by any means.""11
+The definition of a money transmitter does not differentiate between real currencies and convertible virtual currencies. Accepting and transmitting anything of value that substitutes for currency makes a person a money transmitter under the regulations implementing the BSA.12 
+10 FinCEN's regulations provide that whether a person is a money transmitter is a matter of facts and circumstances. The regulations identify six circumstances under which a person is not a money transmitter, despite accepting and transmitting currency, funds, or value that substitutes for currency. 31 CFR § 1010.100(ff)(5)(ii)(A)-(F). 
+11 31 CFR § 1010.100(ff)(5)(i)(A). 
+12 Ibid.
+12As our response is not in the form of an administrative ruling, the substance of this letter should not be considered determinative in any state or federal investigation, litigation, grand jury proceeding, or proceeding before any other governmental body.
+"
+PROVIDERS/SELLERS OF PREPAID ACCESS,Description,"A person's acceptance and/or transmission of convertible virtual currency cannot be characterized as providing or selling prepaid access because prepaid access is limited to real currencies. 18
+18 This is true even if the person holds the value accepted for a period of time before transmitting some or all of that value at the direction of the person from whom the value was originally accepted. FinCEN's regulations define ""prepaid access"" as ""access to funds or the value of funds that have been paid in advance and can be retrieved or transferred at some point in the future through an electronic device or vehicle, such as a card, code, electronic serial number, mobile identification number, or personal identification number."" 31 CFR § 1010.100(ww). Thus, ""prepaid access"" under FinCEN's regulations is limited to ""access to funds or the value of funds."" If FinCEN had intended prepaid access to cover funds denominated in a virtual currency or something else that substitutes for real currency, it would have used language in the definition of prepaid access like that in the definition of money transmission, which expressly includes the acceptance and transmission of ""other value that substitutes for currency."" 31 CFR § 1010.100(ff)(5)(i) . 
+"
+DEALERS IN FOREIGN EXCHANGE,Description,"A person must exchange the currency of two or more countries to be considered a dealer in foreign exchange.19 Virtual currency does not meet the criteria to be considered ""currency"" under the BSA, because it is not legal tender. Therefore, a person who accepts real currency in exchange for virtual currency, or vice versa, is not a dealer in foreign exchange under FinCEN's regulations.
+19 FinCEN defines a ""dealer in foreign exchange"" as a ""person that accepts the currency, or other monetary instruments, funds, or other instruments denominated in the currency, of one or more countries in exchange for the currency, or other monetary instruments, funds, or other instruments denominated in the currency, of one or more other countries in an amount greater than $1,000 for any other person on any day in one or more transactions, whether or not for same-day delivery."" 31 CFR § 1010.100(ff)(1). 
+"
+INTRODUCTION,Description,FinCEN has reviewed different activities involving virtual currency and has made determinations regarding the appropriate regulatory treatment of administrators and exchangers under three scenarios: brokers and dealers of e-currencies and e-precious metals; centralized convertible virtual currencies; and de-centralized convertible virtual currencies.
+E-CURRENCIES AND E-PRECIOUS METALS,Description,"The first type of activity involves electronic trading in e-currencies or e-precious metals.13 In 2008, FinCEN issued guidance stating that as long as a broker or dealer in real currency or other commodities accepts and transmits funds solely for the purpose of effecting a bona fide purchase or sale of the real currency or other commodities for or with a customer, such person is not acting as a money transmitter under the regulations.14
+However, if the broker or dealer transfers funds between a customer and a third party that is not part of the currency or commodity transaction, such transmission of funds is no longer a fundamental element of the actual transaction necessary to execute the contract for the purchase or sale of the currency or the other commodity. This scenario is, therefore, money transmission.15 Examples include, in part, (1) the transfer of funds between a customer and a third party by permitting a third party to fund a customer's account; (2) the transfer of value from a customer's currency or commodity position to the account of another customer; or (3) the closing out of a customer's currency or commodity position, with a transfer of proceeds to a third party. Since the definition of a money transmitter does not differentiate between real currencies and convertible virtual currencies, the same rules apply to brokers and dealers of e-currency and e-precious metals.
+13 Typically, this involves the broker or dealer electronically distributing digital certificates of ownership of real currencies or precious metals, with the digital certificate being the virtual currency. However, the same conclusions would apply in the case of the broker or dealer issuing paper ownership certificates or manifesting customer ownership or control of real currencies or commodities in an account statement or any other form. These conclusions would also apply in the case of a broker or dealer in commodities other than real currencies or precious metals. A broker or dealer of e-currencies or e-precious metals that engages in money transmission could be either an administrator or exchanger depending on its business model. 
+14 Application of the Definition of Money Transmitter to Brokers and Dealers in Currency and other Commodities, FIN-2008-G008, Sept. 10, 2008. The guidance also notes that the definition of money transmitter excludes any person, such as a futures commission merchant, that is ""registered with, and regulated or examined by…the Commodity Futures Trading Commission."" 
+15 In 2011, FinCEN amended the definition of money transmitter. The 2008 guidance, however, was primarily concerned with the core elements of the definition - accepting and transmitting currency or value - and the exemption for acceptance and transmission integral to another transaction not involving money transmission. The 2011 amendments have not materially changed these aspects of the definition. 
+"
+CENTRALIZED VIRTUAL CURRENCIES,Description,"The second type of activity involves a convertible virtual currency that has a centralized repository. The administrator of that repository will be a money transmitter to the extent that it allows transfers of value between persons or from one location to another. This conclusion applies, whether the value is denominated in a real currency or a convertible virtual currency. In addition, any exchanger that uses its access to the convertible virtual currency services provided by the administrator to accept and transmit the convertible virtual currency on behalf of others, including transfers intended to pay a third party for virtual goods and services, is also a money transmitter.
+ FinCEN understands that the exchanger's activities may take one of two forms. The first form involves an exchanger (acting as a ""seller"" of the convertible virtual currency) that accepts real currency or its equivalent from a user (the ""purchaser"") and transmits the value of that real currency to fund the user's convertible virtual currency account with the administrator. Under FinCEN's regulations, sending ""value that substitutes for currency"" to another person or to another location constitutes money transmission, unless a limitation to or exemption from the definition applies.16 This circumstance constitutes transmission to another location, namely from the user's account at one location (e.g., a user's real currency account at a bank) to the user's convertible virtual currency account with the administrator. It might be argued that the exchanger is entitled to the exemption from the definition of ""money transmitter"" for persons involved in the sale of goods or the provision of services. Under such an argument, one might assert that the exchanger is merely providing the service of connecting the user to the administrator and that the transmission of value is integral to this service. However, this exemption does not apply when the only services being provided are money transmission services.17
+The second form involves a de facto sale of convertible virtual currency that is not completely transparent. The exchanger accepts currency or its equivalent from a user and privately credits the user with an appropriate portion of the exchanger's own convertible virtual currency held with the administrator of the repository. The exchanger then transmits that internally credited value to third parties at the user's direction. This constitutes transmission to another person, namely each third party to which transmissions are made at the user's direction. To the extent that the convertible virtual currency is generally understood as a substitute for real currencies, transmitting the convertible virtual currency at the direction and for the benefit of the user constitutes money transmission on the part of the exchanger.
+16 See footnote 11 and adjacent text. 31 CFR § 1010.100(ff)(5)(i)(A). 
+17 31 CFR § 1010.100(ff)(5)(ii)(F). 
+"
+DE-CENTRALIZED VIRTUAL CURRENCIES,Description,"A final type of convertible virtual currency activity involves a de-centralized convertible virtual currency (1) that has no central repository and no single administrator, and (2) that persons may obtain by their own computing or manufacturing effort.
+A person that creates units of this convertible virtual currency and uses it to purchase real or virtual goods and services is a user of the convertible virtual currency and not subject to regulation as a money transmitter. By contrast, a person that creates units of convertible virtual currency and sells those units to another person for real currency or its equivalent is engaged in transmission to another location and is a money transmitter. In addition, a person is an exchanger and a money transmitter if the person accepts such de-centralized convertible virtual currency from one person and transmits it to another person as part of the acceptance and transfer of currency, funds, or other value that substitutes for currency.
+"
+QUESTIONS/COMMENTS,Description,Financial institutions with questions about this guidance or other matters related to compliance with the implementing regulations of the BSA may contact FinCEN's Regulatory Helpline at (800) 949-2732.
+QUESTION,Description,"This responds to your letter of June 1, 2013, seeking an administrative ruling from the Financial Crimes Enforcement Network (“FinCEN”) on behalf of [the Company], about [the Company]’s possible status as a money services business (“MSB”) under the Bank Secrecy Act (“BSA”). Specifically, you ask whether certain ways of disposing of the Bitcoins mined by [the Company] would make [the Company] a money transmitter under the BSA.
+You state that [the Company] mines Bitcoins. You further state that the Bitcoins that [the Company] has mined have not yet been used or transferred, but that [the Company] may decide to use this virtual currency to purchase goods or services, convert the virtual currency into currency of legal tender and use the currency to purchase goods and services, or transfer the virtual currency to the owner of the company. You ask in your letter whether any of these transactions would make [the Company] a money transmitter under the BSA.
+"
+BACKGROUND,Description,"On July 21, 2011, FinCEN published a Final Rule amending definitions and other regulations relating to MSBs (the “Rule”).1 The amended regulations define an MSB as “a person wherever located doing business, whether or not on a regular basis or as an organized business concern, wholly or in substantial part within the United States, in one or more of the capacities listed in paragraphs (ff)(1) through (ff)(6) of this section. This includes but is not limited to maintenance of any agent, agency, branch, or office within the United States.”2
+BSA regulations, as amended, define the term “money transmitter” to include a person that provides money transmission services, or any other person engaged in the transfer of funds. The term “money transmission services” means the acceptance of currency, funds, or other value that substitutes for currency from one person and the transmission of currency, funds, or other value that substitutes for currency to another location or person by any means.3 The regulations also stipulate that whether a person is a money transmitter is a matter of facts and circumstances, and identifies circumstances under which a person’s activities would not make such person a money transmitter.4
+On March 18, 2013, FinCEN issued guidance on the application of FinCEN’s regulations to transactions in virtual currencies (the “guidance”).5 FinCEN's regulations define currency (also referred to as “real” currency) as “the coin and paper money of the United States or of any other country that [i] is designated as legal tender and that [ii] circulates and [iii] is customarily used and accepted as a medium of exchange in the country of issuance.”6 In contrast to real currency, “virtual” currency is a medium of exchange that operates like a currency in some environments, but does not have all the attributes of real currency. In particular, virtual currency does not have legal tender status in any jurisdiction. The guidance addresses “convertible” virtual currency. This type of virtual currency either has an equivalent value in real currency, or acts as a substitute for real currency.
+For purposes of the guidance, FinCEN refers to the participants in generic virtual currency arrangements, using the terms “exchanger,” “administrator,” and “user.” An exchanger is a person engaged as a business in the exchange of virtual currency for real currency, funds, or other virtual currency. An administrator is a person engaged as a business in issuing (putting into circulation) a virtual currency, and who has the authority to redeem (to withdraw from circulation) such virtual currency. A user is a person that obtains virtual currency to purchase goods or services on the user’s own behalf.
+The guidance makes clear that an administrator or exchanger of convertible virtual currencies that (1) accepts and transmits a convertible virtual currency or (2) buys or sells convertible virtual currency in exchange for currency of legal tender or another convertible virtual currency for any reason (including when intermediating between a user and a seller of goods or services the user is purchasing on the user’s behalf) is a money transmitter under FinCEN's regulations, unless a limitation to or exemption from the definition applies to the person.7 The guidance also makes clear that “a user who obtains convertible virtual currency and uses it to purchase real or virtual goods or services is not an MSB under FinCEN's regulations.” FinCEN understands your letter to amount to a request to elaborate on this last statement in the specific context of a user that obtains the convertible virtual currency Bitcoin by mining.
+1  Bank Secrecy Act Regulations – Definitions and Other Regulations Relating to Money Services Businesses, 76 FR 43585 (July 21, 2011).
+2  31 CFR § 1010.100(ff).
+3  31 CFR § 1010.100(ff)(5)(i)(A) and (B).
+4  31 CFR § 1010.100(ff)(5)(ii).
+5  FIN-2013-G001, “Application of FinCEN’s Regulations to Persons Administering, Exchanging, or Using Virtual Currencies,” March 18, 2013.
+6  31 CFR § 1010.100(m).
+7  The definition of “money transmitter” in FinCEN's regulations defines six sets of circumstances – variously referred to as limitations or exemptions – under which a person is not a money transmitter, despite accepting and transmitting currency, funds, or value that substitutes for currency. 31 CFR § 1010.100(ff)(5)(ii)(A)-(F).
+"
+ANSWER,Description,"How a user obtains a virtual currency may be described using any number of other terms, such as “earning,” “harvesting,” “mining,” “creating,” “auto-generating,” “manufacturing,” or “purchasing,” depending on the details of the specific virtual currency model involved. The label applied to a particular process of obtaining a virtual currency is not material to the legal characterization under the BSA of the process or of the person engaging in the process to send that virtual currency or its equivalent value to any other person or place. What is material to the conclusion that a person is not an MSB is not the mechanism by which a person obtains the convertible virtual currency, but what the person uses the convertible virtual currency for, and for whose benefit.
+FinCEN understands that Bitcoin mining imposes no obligations on a Bitcoin user to send mined Bitcoin to any other person or place for the benefit of another. Instead, the user is free to use the mined virtual currency or its equivalent for the user’s own purposes, such as to purchase real or virtual goods and services for the user’s own use. To the extent that a user mines Bitcoin and uses the Bitcoin solely for the user’s own purposes and not for the benefit of another, the user is not an MSB under FinCEN’s regulations, because these activities involve neither “acceptance” nor “transmission” of the convertible virtual currency and are not the transmission of funds within the meaning of the Rule. This is the case whether the user mining and using the Bitcoin is an individual or a corporation, and whether the user is purchasing goods or services for the user’s own use, paying debts previously incurred in the ordinary course of business, or (in the case of a corporate user) making distributions to shareholders. Activities that, in and of themselves, do not constitute accepting and transmitting currency, funds or the value of funds, are activities that do not fit within the definition of “money transmission services” and therefore are not subject to FinCEN’s registration, reporting, and recordkeeping regulations for MSBs.8
+From time to time, as your letter has indicated, it may be necessary for a user to convert Bitcoin that it has mined into a real currency or another convertible virtual currency, either because the seller of the goods or services the user wishes to purchase will not accept Bitcoin, or because the user wishes to diversify currency holdings in anticipation of future needs or for the user’s own investment purposes. In undertaking such a conversion transaction, the user is not acting as an exchanger, notwithstanding the fact that the user is accepting a real currency or another convertible virtual currency and transmitting Bitcoin, so long as the user is undertaking the transaction solely for the user’s own purposes and not as a business service performed for the benefit of another. A user’s conversion of Bitcoin into a real currency or another convertible virtual currency, therefore, does not in and of itself make the user a money transmitter.9
+8  However, a user wishing to purchase goods or services with Bitcoin it has mined, which pays the Bitcoin to a third party at the direction of a seller or creditor, may be engaged in money transmission. A number of older FinCEN administrative rulings, although not directly on point because they interpret an older version of the regulatory definition of MSBs, discuss situations involving persons that would have been exempted from MSB status, but for their payments to third parties not involved in the original transaction. See FIN-2008-R004 (Whether a Foreign Exchange Consultant is a Currency Dealer or Exchanger or Money Transmitter - 05/09/2008); FIN-2008-R003 (Whether a Person That is Engaged in the Business of Foreign Exchange Risk Management is a Currency Dealer or Exchanger or Money Transmitter - 05/09/2008); FIN-2008-R002 (Whether a Foreign Exchange Dealer is a Currency Dealer or Exchanger or Money Transmitter - 05/09/2008).
+9  As noted in footnote 8 above, however, a user engaging in such a transaction, which pays the Bitcoin to a third party at the direction of the counterparty, may be engaged in money transmission.
+"
+CONCLUSION,Description,"FinCEN therefore concludes that, under the facts you have provided, [the Company] would be a user of Bitcoin, and not an MSB, to the extent that it uses Bitcoin it has mined: (a) to pay for the purchase of goods or services, pay debts it has previously incurred (including debts to its owner(s)), or make distributions to owners; or (b) to purchase real currency or another convertible virtual currency, so long as the real currency or other convertible virtual currency is used solely in order to make payments (as set forth above) or for [the Company]’s own investment purposes. Any transfers to third parties at the behest of sellers, creditors, owners, or counterparties involved in these transactions should be closely scrutinized, as they may constitute money transmission. (See footnotes 8 and 9 above.) And of course, should [the Company] engage in any other activity constituting acceptance and transmission of either currency of legal tender or virtual currency, it may be engaged in money transmission activities that would be subject to the requirements of the BSA.
+This ruling is provided in accordance with the procedures set forth at 31 CFR Part1010 Subpart G. In arriving at the conclusions in this administrative ruling, we have relied upon the accuracy and completeness of the representations you made in your communications with us. Nothing precludes FinCEN from arriving at a different conclusion or from taking other action should circumstances change or should any of the information you have provided prove inaccurate or incomplete. We reserve the right, after redacting your name and address, and similar identifying information for your clients, to publish this letter as guidance to financial institutions in accordance with our regulations.10 You have fourteen days from the date of this letter to identify any other information you believe should be redacted and the legal basis for redaction.
+If you have questions about this ruling, please contact FinCEN's regulatory helpline at (703) 905-3591.
+10  31 CFR §§ 1010.711-717.
+"
+QUESTION,Description,"This responds to your letters of May 21, 2013 and July 10, 2013, seeking an administrative ruling from the Financial Crimes Enforcement Network (“FinCEN”) regarding the status of [ ] (the “Company”) as a money services business (“MSB”) under the Bank Secrecy Act (“BSA”). Specifically, you ask whether the periodic investment of the Company in convertible virtual currency, and the production and distribution of software to facilitate the Company’s purchase of virtual currency for purposes of its own investment, would make the Company a money transmitter under the BSA.
+In your May 21, 2013 letter, you state that the Company intends to produce a piece of software that will facilitate the Company’s purchase of virtual currency from sellers, by automating the collection of the virtual currency and the payment of the equivalent in currency of legal tender. The seller would initiate the process via the software’s interface, offering its virtual currency to the Company, choosing among several options for a means of receiving the equivalent in currency of legal tender (check, credit to a designated credit, debit, or prepaid card, or payment processed through a third-party money transmitter), and paying a transaction fee. The software would not be sold or provided to any third party for resale, and it would be reserved for the sole use of the Company’s counterparties.
+Your addendum of July 10, 2013 clarifies that the Company intends to limit its activities to investing in convertible virtual currencies for its own account, purchasing virtual currency from sellers and reselling the currency at the Company’s discretion, whenever such purchases and sales make investment sense according to the Company’s business plan. The seller would offer its virtual currency to the Company via the software discussed above, and the Company would sell all or part of its virtual currency at a virtual currency exchange after receipt from the seller, at a time of the Company’s choosing based on the Company’s own investment decisions.
+"
+BACKGROUND,Description,"For purposes of the guidance, FinCEN refers to the participants in generic virtual currency arrangements, using the terms “exchanger,” “administrator,” and “user.” An exchanger is a person engaged as a business in the exchange of virtual currency for real currency, funds, or other virtual currency. An administrator is a person engaged as a business in issuing (putting into circulation) a virtual currency, and who has the authority to redeem (to withdraw from circulation) such virtual currency. A user is a person that obtains virtual currency to purchase goods or services on the user’s own behalf.
+How a user engages in obtaining a virtual currency may be described using any number of other terms, such as “earning,” “harvesting,” “mining,” “creating,” “auto-generating,” “manufacturing,” or “purchasing,” depending on the details of the specific virtual currency model involved. The label applied to a particular process of obtaining a virtual currency is not material to the legal characterization under the BSA of the process or of the person engaging in the process to send that virtual currency or its equivalent value to any other person or place. What is material to the conclusion that a person is not an MSB is not the mechanism by which person obtains the convertible virtual currency, but what the person uses the convertible virtual currency for, and for whose benefit. Activities that, in and of themselves, do not constitute accepting and transmitting currency, funds or the value of funds do not fit within the definition of “money transmission services” and therefore are not subject to FinCEN’s registration, reporting, and recordkeeping regulations for MSBs.9
+This ruling is provided in accordance with the procedures set forth at 31 CFR Part1010 Subpart G.11 In arriving at the conclusions in this administrative ruling, we have relied upon the accuracy and completeness of the representations you made in your communications with us. Nothing precludes FinCEN from arriving at a different conclusion or from taking other action should circumstances change or should any of the information you have provided prove inaccurate or incomplete. We reserve the right, after redacting your name and address, and similar identifying information for your clients, to publish this letter as guidance to financial institutions in accordance with our regulations.12 You have fourteen days from the date of this letter to identify any other information you believe should be redacted and the legal basis for redaction.
+If you have questions about this ruling, please contact FinCEN's regulatory helpline at (703) 905-3591.
+9  However, a user wishing to purchase goods or services with a convertible virtual currency it has obtained, which pays the convertible virtual currency to a third party at the direction of a seller or creditor, may be engaged in money transmission. A number of older FinCEN administrative rulings, although not directly on point because they interpret an older version of the regulatory definition of MSBs, discuss situations involving persons that would have been exempted from MSB status, but for their payments to third parties not involved in the original transaction. See FIN-2008-R004 (Whether a Foreign Exchange Consultant is a Currency Dealer or Exchanger or Money Transmitter - 05/09/2008); FIN-2008-R003 (Whether a Person That is Engaged in the Business of Foreign Exchange Risk Management is a Currency Dealer or Exchanger or Money Transmitter - 05/09/2008); FIN-2008-R002 (Whether a Foreign Exchange Dealer is a Currency Dealer or Exchanger or Money Transmitter - 05/09/2008).
+11  Your subsequent e-mail communication of September 24, 2013 has informed us that you received a subpoena from the New York State Department of Financial Services on August 9, 2013 regarding the Company’s activities. Although you have not informed us, and we have not by other means become aware, of the substance of any investigation to which this subpoena may relate, we have waived the requirement in our regulations that you certify that the question at issue in this administrative ruling is not applicable to any ongoing investigation. See 31 CFR §§ 1010.711(a)(4).
+12  31 CFR §§ 1010.711-717.
+"
+ANSWER - SOFTWARE,Description,"On July 21, 2011, FinCEN published a Final Rule amending definitions and other regulations relating to MSBs (the “Rule”).1 The amended regulations define an MSB as “a person wherever located doing business, whether or not on a regular basis or as an organized business concern, wholly or in substantial part within the United States, in one or more of the capacities listed in paragraphs (ff)(1) through (ff)(6) of this section. This includes but is not limited to maintenance of any agent, agency, branch, or office within the United States.”2
+BSA regulations, as amended, define the term “money transmitter” to include a person that provides money transmission services, or any other person engaged in the transfer of funds. The term “money transmission services” means the acceptance of currency, funds, or other value that substitutes for currency from one person and the transmission of currency, funds, or other value that substitutes for currency to another location or person by any means.3 The regulations also stipulate that whether a person is a money transmitter is a matter of facts and circumstances, and identifies circumstances under which a person’s activities would not make such person a money transmitter.4
+The production and distribution of software, in and of itself, does not constitute acceptance and transmission of value, even if the purpose of the software is to facilitate the sale of virtual currency. As a result, the Company’s production and distribution of its contemplated software would not make the Company a money transmitter subject to BSA regulation.5
+1  Bank Secrecy Act Regulations – Definitions and Other Regulations Relating to Money Services Businesses, 76 FR 43585 (July 21, 2011).
+2  31 CFR § 1010.100(ff).
+3  31 CFR § 1010.100(ff)(5)(i)(A) and (B).
+4  31 CFR § 1010.100(ff)(5)(ii).
+5  A number of older FinCEN administrative rulings, although not directly on point because they interpret an older version of the regulatory definition of MSBs, explain the application of our definitions in comparable situations. See, e.g., FIN-2009-R001, “Whether Certain Operations of a Service Provider to Prepaid Stored Value Program Participants is a Money Services Business,” January 22, 2009, available at https://www.fincen.gov/statutes_regs/guidance/pdf/fin-2009-r001.pdf.
+"
+ANSWER - INVESTMENT,Description,"On March 18, 2013, FinCEN issued guidance on the application of FinCEN’s regulations to transactions in virtual currencies (the “guidance”).6 FinCEN's regulations define currency (also referred to as ""real"" currency) as “the coin and paper money of the United States or of any other country that [i] is designated as legal tender and that [ii] circulates and [iii] is customarily used and accepted as a medium of exchange in the country of issuance.”7 In contrast to real currency, “virtual” currency is a medium of exchange that operates like a currency in some environments, but does not have all the attributes of real currency. In particular, virtual currency does not have legal tender status in any jurisdiction. The guidance addresses “convertible” virtual currency. This type of virtual currency either has an equivalent value in real currency, or acts as a substitute for real currency.
+The guidance makes clear that an administrator or exchanger of convertible virtual currencies that (1) accepts and transmits a convertible virtual currency or (2) buys or sells convertible virtual currency in exchange for currency of legal tender or another convertible virtual currency for any reason (including when intermediating between a user and a seller of goods or services the user is purchasing on the user’s behalf) is a money transmitter under FinCEN's regulations, unless a limitation to or exemption from the definition applies to the person.8 The guidance also makes clear that “a user who obtains convertible virtual currency and uses it to purchase real or virtual goods or services is not an MSB under FinCEN's regulations.”
+To the extent that the Company purchases and sells convertible virtual currency, paying and receiving the equivalent value in currency of legal tender to and from counterparties, all exclusively as investments for its own account, it is not engaged in the business of exchanging convertible virtual currency for currency of legal tender for other persons. In effect, when the Company invests in a convertible virtual currency for its own account, and when it realizes the value of its investment, it is acting as a user of that convertible virtual currency within the meaning of the guidance. As a result, to the extent that the Company limits its activities strictly to investing in virtual currency for its own account, it is not acting as a money transmitter and is not an MSB under FinCEN’s regulations. However, any transfers to third parties at the behest of the Company’s counterparties, creditors, or owners entitled to direct payments should be closely scrutinized, as they may constitute money transmission. (See footnote 10 to this ruling.)
+If the Company were to provide services to others (including investment-related or brokerage services) that involved the accepting and transmitting of convertible virtual currency, or the exchange of convertible virtual currency for currency of legal tender or another convertible virtual currency, of course, additional analysis would be necessary to determine the Company’s regulatory status and obligations with respect to such activity.10 In addition, should the Company begin to engage as a business in the exchange of virtual currency against currency of legal tender (or even against other convertible virtual currency), the Company would become a money transmitter under FinCEN’s regulations. Under such circumstances, the Company would have to register with FinCEN, implement an effective, risk-based anti-money laundering program, and comply with the recordkeeping, reporting, and transaction monitoring requirements applicable to money transmitters.
+6  FIN-2013-G001, “Application of FinCEN’s Regulations to Persons Administering, Exchanging, or Using Virtual Currencies,” March 18, 2013.
+7  31 CFR § 1010.100(m).
+8  The definition of “money transmitter” in FinCEN's regulations defines six sets of circumstances – variously referred to as limitations or exemptions – under which a person is not a money transmitter, despite accepting and transmitting currency, funds, or value that substitute for currency. 31 CFR § 1010.100(ff)(5)(ii)(A)-(F).
+10  For example, providing specific brokerage-related services might require the Company to be registered with the Securities and Exchange Commission (SEC) or the Commodities and Futures Trading Commission (CFTC), in which case the Company would be covered under the BSA as a securities broker-dealer or a commodities or futures trader. If the Company did not fall under SEC or CFTC supervision, then the extent to which its money transmission activities were integral to the non-money transmission services it provided would need to be considered in order to determine whether the Company could claim an exemption from the money transmitter definition under 31 CFR § 1010.100(ff)(5)(ii)(F), or would qualify as a money transmitter under FinCEN’s regulations.
+"
+QUESTION,Description,"This responds to your letter of December 3, 2013, seeking an administrative ruling from the Financial Crimes Enforcement Network (“FinCEN”) on behalf of [ ] (the “Company”), about the Company’s possible status as a money services business (“MSB”) under the Bank Secrecy Act (“BSA”). Specifically, you ask whether the convertible virtual currency trading and booking platform that the Company intends to set up (the “Platform”) would make the Company a money transmitter under the BSA. Based on the following analysis of the description of the Platform as presented in your letter, FinCEN finds that the Company would be a money transmitter pursuant to our regulations.
+You state in your letter that the Company wishes to set up a Platform that consists of a trading system (the “System”) to match offers to buy and sell convertible virtual currency for currency of legal tender (“real currency”), and a set of book accounts in which prospective buyers or sellers of one type of currency or the other (“Customers”) can deposit funds to cover their exchanges. The Company will maintain separate accounts in U.S. dollars and a virtual wallet, both segregated from the Company’s operational accounts and protected from seizure by the Company’s creditors (the “Funding Accounts”), in which Customers will deposit their U.S. dollars or convertible virtual currency to fund the exchanges. The Company will maintain the funding received from each Customer in its separate book entry account (the “Customer Account”).
+Once the exchange is funded, the Customer will submit an order to the Company to purchase or sell the currency deposited at a given price.Â The Platform will automatically attempt to match each purchase order of one currency to one or more sell orders of the same currency.Â If a match is found, the Company will purchase from the Customer acting as seller and sell to the Customer acting as buyer, without identifying one to the other. If a match is not found, the Customer may elect to withdraw the funds or keep them in its Customer Account to fund future orders.
+According to your letter, the Company will not allow inter-account transfers, third-party funding of a Customer Account, or payments from one Customer Account to a third party. Payments to or from the Customer are sent or received by credit transmittals of funds through the Automatic Clearinghouse (ACH) system or wire transfers from U.S. banks. In addition, you note that the Platform will not allow any Customer to know the identity of another Customer, and Customers must conduct transactions exclusively through their formal agreements with the Company.
+In your letter, you state that the Company is already registered with FinCEN as a money transmitter and a dealer in foreign exchange. However, you assert that the Company should not be regulated as a money transmitter for the following reasons:
+• The Company acts in a similar manner to securities or commodities exchanges, and there is no money transmission between the Company and any counterparty.
+• If FinCEN were to find that the Company is engaged in money transmission, then such activity would be integral to the Company’s business or eligible for the payment processor exemption.
+• Lastly, should FinCEN find that the above exemptions do not apply, the Company fits the definition of “user” rather than “exchanger” or “administrator” pursuant to FinCEN’ guidance.1
+This letter first will address the application of the definition of money transmission and its exemptions to the Company’s activities, and then address whether the Company should be considered a user rather than an exchanger or administrator of virtual currency.
+1 FIN-2013-G001, “Application of FinCEN’s Regulations to Persons Administering, Exchanging, or Using Virtual Currencies,” March 18, 2013 (the “Guidance”).
+"
+ANSWER - MONEY TRANSMISSION,Description,"In your letter, you reference language from FinCEN’s definition of money transmitter that existed prior to FinCEN’s 2011 amendments to the MSB definition. On July 21, 2011, FinCEN published a Final Rule amending definitions and other regulations relating to MSBs (the “Rule”).2 The amended regulations define an MSB as “a person wherever located doing business, whether or not on a regular basis or as an organized or licensed business concern, wholly or in substantial part within the United States, in one or more of the capacities listed in paragraphs (ff)(1) through (ff)(7) of this section. This includes but is not limited to maintenance of any agent, agency, branch, or office within the United States.”3
+The Rule defines the term “money transmitter” to include a person that provides money transmission services, or any other person engaged in the transfer of funds. The term “money transmission services” means the acceptance of currency, funds, or other value that substitutes for currency from one person and the transmission of currency, funds, or other value that substitutes for currency to another location or person by any means.4 The regulations also stipulate that whether a person is a money transmitter is a matter of facts and circumstances, and identifies circumstances under which a person’s activities would not make such person a money transmitter.5
+You argue that the Platform renders exchanges anonymous among Customers in the same way open exchanges for publicly traded equities keep the identity of each member’s counterparty confidential. At this time, your analogy to the securities and futures industries and their traditional methods for buying and selling securities and commodities is not relevant for analysis of the Company’s obligations under the BSA. FinCEN’s guidance issued on a product or service under one set of specific facts and circumstances should only be relied upon when applied to another product or service that shares the same specific facts and circumstances.
+As explained in the Guidance, a person is an exchanger and a money transmitter if the person accepts convertible virtual currency from one person and transmits it to another person as part of the acceptance and transfer of currency, funds, or other value that substitutes for currency.6 We disagree with your contention that there is no money transmission when the instructions of the Customers are issued subject to the condition of finding an offsetting match. The regulatory definition of money transmission does not contain any element of conditionality before it applies. A person that accepts currency, funds, or any value that substitutes for currency, with the intent and/or effect of transmitting currency, funds, or any value that substitutes for currency to another person or location if a certain predetermined condition established by the transmitter is met, is a money transmitter under FinCEN’s regulations. The fact that such a transmission sometimes may not occur in your business model if no match is found does not remove the Company from the scope of the regulations for those transactions that do occur.
+You state that if money transmission occurs at all, it occurs between the Customer that sells and the Customer that purchases virtual currency. Your letter clearly describes the Company’s Platform as consisting of two parts: an electronic matching book for offers of buying and selling virtual currency and a set of book accounts that pre-fund the transactions ordered by Customers that want to exchange virtual currency for real currency (and, on the other hand, by Customers that want to exchange real currency for virtual currency). You state that a key feature of the Platform is that Customers are never identified to each other, even after the buyer and the seller are matched. The fact that Customers are never identified to each other does not affect FinCEN’s analysis of the transactions. FinCEN finds that in each trade conducted through the Platform, two money transmission transactions occur: one between the Company and the Customer wishing to buy virtual currency, and another between the Company and the Customer wishing to sell such virtual currency at the same exchange rate.
+With regard to whether the money transmission is integral to the provision of the Company’s service, and thus potentially eligible for exemption, FinCEN has concluded that the money transmission that takes place within the System does not qualify for the exemption. There are three fundamental conditions that must be met for the exemption to apply:
+• The money transmission component must be part of the provision of goods or services distinct from money transmission itself.
+• The exemption can only be claimed by the person that is engaged in the provision of goods or services distinct from money transmission.
+• The money transmission component must be integral (that is, necessary) for the provision of the goods or services.
+In FinCEN’s view, the payment service that the Company intends to offer meets the definition of money transmission. The Company is facilitating the transfer of value, both real and virtual, between third parties. Such money transmission is the sole purpose of the Company’s System, and is not a necessary part of another, non-money transmission service being provided by the Company. Although rendered before the 2011 modifications to MSB definitions and in some cases involving a different type of MSB, FinCEN reached the same conclusion in several administrative rulings that apply to this particular point.7
+As you noted in your letter, FinCEN stipulates four conditions for the payment processor exemption to apply to a particular business pattern:8
+• the entity providing the service must facilitate the purchase of goods or services, or the payment of bills for goods or services (other than money transmission itself);
+• the entity must operate through clearance and settlement systems that admit only BSA-regulated financial institutions;
+• the entity must provide the service pursuant to a formal agreement; and
+• the entity’s agreement must be at a minimum with the seller or creditor that provided the goods or services and receives the funds.
+Despite your assertion that this exemption would apply to the Platform, the Company fails to meet two of the conditions for the exemption. Specifically, the Customer is not receiving payment as a seller or creditor from a buyer or debtor for the provision of non-money transmission related goods or services (FinCEN does not consider providing virtual currency for real currency or vice versa as a non-money transmission related service), and the Company is not operating through a clearing and settlement system that only admits BSA-regulated financial institutions as members. Although, according to your letter, payments to or from the Customer Accounts may take place in part using a clearing and settlement system such as EPN, FedACH, or FedWire, the Platform itself is not a clearance and settlement system that admits only BSA-regulated financial institutions, and the payments of convertible virtual currency to and from the Customers, by definition, take place outside such a clearance and settlement system.
+For the above reasons, FinCEN has determined that the Company is engaged in money transmission, and such activity is not covered by either the integral exemption or the payment processor exemption.
+2  Bank Secrecy Act Regulations - Definitions and Other Regulations Relating to Money Services Businesses, 76 FR 43585 (July 21, 2011).
+3 31 CFR § 1010.100(ff).
+4  31 CFR § 1010.100(ff)(5)(i)(A).
+5  31 CFR § 1010.100(ff)(5)(ii).
+6 See FIN-2013-G001.
+7 See FIN-2008-R007 (“Whether a Certain Operation Protecting On-line Personal Financial Information is a Money Transmitter” - 06/11/2008); FIN-2008-R004 (“Whether a Foreign Exchange Consultant is a Currency Dealer or Exchanger or Money Transmitter” - 05/09/2008); FIN-2008-R003 (“Whether a Person That is Engaged in the Business of Foreign Exchange Risk Management is a Currency Dealer or Exchanger or Money Transmitter” - 05/09/2008); FIN-2008-R002 (“Whether a Foreign Exchange Dealer is a Currency Dealer or Exchanger or Money Transmitter” - 05/09/2008). 
+8 FIN-2013-R002 (“Whether a Company that Offers a Payment Mechanism Based on Payable-Through Drafts to its Commercial Customers is a Money Transmitter” - 11/13/2013).
+"
+ANSWER - TRADING OBLIGATIONS,Description,"On March 18, 2013, FinCEN issued guidance on the application of FinCEN’s regulations to transactions in virtual currencies (the “Guidance”). 9 FinCEN’s regulations define currency as “the coin and paper money of the United States or of any other country that is designated as legal tender and that circulates and is customarily used and accepted as a medium of exchange in the country of issuance.” 10 In contrast to real currency, ”virtual“ currency is a medium of exchange that operates like a currency in some environments, but does not have all the attributes of real currency. In particular, virtual currency does not have legal tender status in any jurisdiction. The Guidance addresses “convertible” virtual currency. This type of virtual currency either has an equivalent value in real currency, or acts as a substitute for real currency.
+For purposes of the Guidance, FinCEN refers to the participants in generic virtual currency arrangements, using the terms “exchanger,” “administrator,” and “user.” Anexchanger is a person engaged as a business in the exchange of virtual currency for real currency, funds, or other virtual currency. An administrator is a person engaged as a business in issuing (putting into circulation) a virtual currency, and who has the authority to redeem (to withdraw from circulation) such virtual currency. A user is a person that obtains virtual currency to purchase goods or services on the user’s own behalf.
+The Guidance makes clear that an administrator or exchanger of convertible virtual currencies that accepts and transmits a convertible virtual currency, or buys or sells convertible virtual currency in exchange for currency of legal tender or another convertible virtual currency for any reason is a money transmitter under FinCEN’s regulations, unless a limitation to or exemption from the definition applies to the person.11 The guidance also makes clear that “a user who obtains convertible virtual currency and uses it to purchase real or virtual goods or services is not an MSB under FinCEN’s regulations.”
+How a user engages in obtaining a virtual currency may be described using any number of other terms, such as “earning,” “harvesting,” “mining,” “creating,” “auto-generating,” “manufacturing,” or “purchasing,” depending on the details of the specific virtual currency model involved. The label applied to a particular process of obtaining virtual currency is not material to its characterization under the BSA. Whether a person is deemed to be an MSB depends on how that person uses the convertible virtual currency, and for whose benefit. The mechanism by which the virtual currency is obtained is not material in determining MSB status.
+FinCEN does not accept the Company’s argument that it should be considered a user and not an exchanger, because “a true virtual currency exchange would have its own reserve of virtual currency and dollars that it would buy and sell in order to fund exchanges with its users.” As explained in the Guidance and indicated above, a person is an exchanger and a money transmitter if the person accepts convertible virtual currency from one person and transmits it to another person as part of the acceptance and transfer of currency, funds, or other value that substitutes for currency. The method of funding the transactions is not relevant to the definition of money transmitter. An exchanger will be subject to the same obligations under FinCEN regulations regardless of whether the exchanger acts as a broker (attempting to match two (mostly) simultaneous and offsetting transactions involving the acceptance of one type of currency and the transmission of another) or as a dealer (transacting from its own reserve in either convertible virtual currency or real currency). Therefore, FinCEN finds that the Company is acting as an exchanger of convertible virtual currency, as that term was described in the Guidance.
+When engaging in convertible virtual currency transactions as an exchanger, a person must register with FinCEN as a money transmitter, assess the money laundering risk involved in its non-exempt transactions, and implement an anti-money laundering program to mitigate such risk. In addition, the Company must comply with the recordkeeping, reporting, and transaction monitoring requirements under FinCEN regulations. Examples of such requirements include the filing of Currency Transaction Reports (31 CFR § 1022.310) and Suspicious Activity Reports (31 CFR § 1022.320), whenever applicable, general recordkeeping maintenance (31 CFR § 1010.410), and recordkeeping related to the sale of negotiable instruments (31 CFR § 1010.415). Furthermore, to the extent that any of the Company’s transactions constitute a “transmittal of funds” (31 CFR § 1010.100(ddd)) under FinCEN’s regulations, then the Company must also comply with the “Funds Transfer Rule” (31 CFR § 1010.410(e)) and the “Funds Travel Rule” (31 CFR § 1010.410(f)).12
+9 See footnote 1.
+10 31 CFR § 1010.100(m).
+11 The definition of “money transmitter” in FinCEN‘s regulations defines six sets of circumstances - variously referred to as limitations or exemptions - under which a person is not a money transmitter, despite accepting and transmitting currency, funds, or value that substitutes for currency. 31 CFR § 1010.100(ff)(5)(ii)(A)-(F).
+12 For example, the definition of transmittal of funds involves unconditional transmittal orders. Please note that FinCEN does not consider some predetermined conditions (such as “at market”) to exempt a series of transactions involving the acceptance and transmission of currency, funds, or value that substitutes for currency from a transmitter to a recipient from the definition of transmittal of funds and its related recordkeeping requirements.
+"
+QUESTION,Description,"This responds to your letter of January 6, 2014, seeking an administrative ruling from the Financial Crimes Enforcement Network (“FinCEN”) on behalf of [ ] (the “Company”), about the Company’s possible status as a money services business (“MSB”) under the Bank Secrecy Act (“BSA”). Specifically, you ask whether the convertible virtual currency payment system the Company intends to set up (the “System”) would make the Company a money transmitter under the BSA. Based on the following analysis of the description of the System to provide payments to merchants who wish to receive customer payments in Bitcoin, FinCEN finds that, if the Company sets up the System, the Company would be a money transmitter and should comply with all risk management, risk mitigation, recordkeeping, reporting, and transaction monitoring requirements corresponding to such status.
+You state in your letter that the Company wishes to set up a System that will provide virtual currency-based payments to merchants in the United States and (mostly) Latin America, who wish to receive payment for goods or services sold in a currency other than that of legal tender in their respective jurisdictions. The Company would receive payment from the buyer or debtor in currency of legal tender (“real currency”), and transfer the equivalent in Bitcoin to the seller or creditor, minus a transaction fee. The current intended market for the System is the hotel industry in four Latin American countries where, because of currency controls and extreme inflation, merchants face substantial foreign exchange risks when dealing with overseas customers.
+According to your letter, a merchant will sign up with the Company to use the System, and incorporate the Company’s software into its website. Customers purchasing the merchant’s goods or services (e.g., hotel reservations) will pay for the purchase using a credit card. Instead of the credit card payment going to the merchant, it will go to the Company, which will transfer the equivalent in Bitcoin to the merchant. The Company pays the merchant using the reserve of Bitcoin it has acquired from wholesale purchases from virtual currency exchangers at the Company’s discretion (thus the Company assumes any exchange risk that occurs during the time between the Company’s wholesale purchases and its payment to a merchant). The Company has no agreement with the customer and will only make payment to the merchant.
+You maintain that the Company should not be regulated as a money transmitter because it does not conform to the definition of virtual currency exchanger, due to the fact that the Company makes payments from an inventory it maintains, rather than funding each individual transaction. You also maintain that, should the Company be considered an exchanger of convertible virtual currency, the Company’s business should be covered under an exemption that applies to certain payment processing activities,1 and/or the Company’s transmissions should be deemed integral to the transaction and thereby covered under another exemption from money transmission.2
+1 31 CFR § 1010.100(ff)(5)(ii)(B).
+2  31 CFR § 1010.100(ff)(5)(ii)(F).
+"
+ANSWER - PAYMENT TRANSACTIONS,Description,"On March 18, 2013, FinCEN issued guidance on the application of FinCEN’s regulations to transactions in virtual currencies (the “Guidance”).3 FinCEN's regulations define “currency” as “[t]he coin and paper money of the United States or of any other country that is designated as legal tender and that circulates and is customarily used and accepted as a medium of exchange in the country of issuance.”4 In contrast to real currency, “virtual” currency is a medium of exchange that operates like a currency in some environments, but does not have all the attributes of real currency. In particular, virtual currency does not have legal tender status in any jurisdiction. The Guidance addresses “convertible” virtual currency. This type of virtual currency either has an equivalent value in real currency, or acts as a substitute for real currency.
+For purposes of the Guidance, FinCEN refers to the participants in generic virtual currency arrangements, using the terms “exchanger,” “administrator,” and “user.” Anexchanger is a person engaged as a business in the exchange of virtual currency for real currency, funds, or other virtual currency. An administrator is a person engaged as a business in issuing (putting into circulation) a virtual currency, and who has the authority to redeem (to withdraw from circulation) such virtual currency. A user is a person that obtains virtual currency to purchase goods or services.5 Under the Guidance, both exchangers and administrators are considered to be money transmitters unless a limitation or exemption from the definition of money transmitter applies to that person.6
+FinCEN disagrees with your position that the Company does not convert the customer’s real currency into virtual currency because the Company purchases and stores large quantities of Bitcoin that the Company then uses to pay the merchant. As described above, the Company is an exchanger under the Guidance because it engages as a business in accepting and converting the customer’s real currency into virtual currency for transmission to the merchant. The fact that the Company uses its cache of Bitcoin to pay the merchant is not relevant to whether it fits within the definition of money transmitter. An exchanger will be subject to the same obligations under FinCEN regulations regardless of whether the exchanger acts as a broker (attempting to match two (mostly) simultaneous and offsetting transactions involving the acceptance of one type of currency and the transmission of another) or as a dealer (transacting from its own reserve in either convertible virtual currency or real currency).
+FinCEN concludes that the Company would be a money transmitter, specifically because it is acting as an exchanger of convertible virtual currency, as that term was described in the Guidance. Additionally, you then ask, if FinCEN determines that the Company is an exchanger, whether either an exemption for certain payment processing activities or an exemption for transactions integral to the sale of other goods or services would apply.
+3 FIN-2013-G001(“Application of FinCEN’s Regulations to Persons Administering, Exchanging, or Using Virtual Currencies,” March 18, 2013).
+4  31 CFR § 1010.100(m).
+5  FIN-2014-R001 “Application of FinCEN’s Regulations to Virtual Currency Mining Operations” - 01/30/2014, clarified that a user is a person that obtains virtual currency to purchase goods or services on the user’s own behalf. (emphasis added)
+6 See FIN-2013-G001.
+"
+ANSWER - MONEY TRANSMISSION,Description,"On July 21, 2011, FinCEN published a Final Rule amending definitions and other regulations relating to MSBs (the “Rule”).7 The amended regulations define an MSB as “a person wherever located doing business, whether or not on a regular basis or as an organized or licensed business concern, wholly or in substantial part within the United States, in one or more of the capacities listed in paragraphs (ff)(1) through (ff)(7) of this section. This includes but is not limited to maintenance of any agent, agency, branch, or office within the United States.” 8
+BSA regulations, as amended, define the term “money transmitter” to include a person that provides money transmission services, or any other person engaged in the transfer of funds. The term “money transmission services” means the acceptance of currency, funds, or other value that substitutes for currency from one person and the transmission of currency, funds, or other value that substitutes for currency to another location or person by any means.9 The regulations also stipulate that whether a person is a money transmitter is a matter of facts and circumstances, and identifies circumstances under which a person’s activities would not make such person a money transmitter.10
+FinCEN stipulates four conditions for the payment processor exemption to apply to a particular business pattern:
+• the entity providing the service must facilitate the purchase of goods or services, or the payment of bills for goods or services (other than money transmission itself);
+• the entity must operate through clearance and settlement systems that admit only BSA-regulated financial institutions;
+• the entity must provide the service pursuant to a formal agreement; and
+• the entity’s agreement must be at a minimum with the seller or creditor that provided the goods or services and receives the funds.11
+The Company fails to satisfy one of these conditions. The Company is not operating through clearing and settlement systems that only admit BSA-regulated financial institutions as members. According to your letter the real currency payments from the consumer take place within a clearing and settlement system that only admits BSA-regulated financial institutions as members (specifically, a credit card network), however, the payment of the Bitcoin equivalent to the merchant, by definition, takes place outside such a clearing and settlement system, either to a merchant-owned virtual currency wallet or to a larger virtual currency exchange that admits both financial institution and non-financial institution members, for the account of the merchant.
+With regard to whether the money transmission is integral to the provision of the Company’s service, and thus potentially eligible for exemption, FinCEN has concluded that the money transmission that takes place within the System does not qualify for the exemption. There are three fundamental conditions that must be met for the exemption to apply:
+• The money transmission component must be part of the provision of goods or services distinct from money transmission itself;
+• The exemption can only be claimed by the person that is engaged in the provision of goods or services distinct from money transmission;
+• The money transmission component must be integral (that is, necessary) for the provision of the goods or services.
+In FinCEN’s view, the payment service that the Company intends to offer meets the definition of money transmission. Such money transmission is the sole purpose of the Company’s System, and is not a necessary part of another, non-money transmission service being provided by the Company. Although rendered before the 2011 modifications to MSB definitions and in some cases involving a different type of MSB, FinCEN reached the same conclusion in several administrative rulings that apply to this particular point.12
+For the above reasons, FinCEN has determined that the Company is engaged in money transmission, and such activity is not covered by either the payment processor or the integral exemption. Please note that FinCEN would reach the same conclusions if payments were made in virtual currencies other than Bitcoin. As a money transmitter, the Company will be required to (a) register with FinCEN, (b) conduct a comprehensive risk assessment of its exposure to money laundering,13 (c) implement an Anti-Money Laundering Program based on such risk assessment, and (d) comply with the recordkeeping, reporting and transaction monitoring obligations set down in Parts 1010 and 1022 of 31 CFR Chapter X. Examples of such requirements include the filing of Currency Transaction Reports (31 CFR § 1022.310) and Suspicious Activity Reports (31 CFR § 1022.320), whenever applicable, general recordkeeping maintenance (31 CFR § 1010.410), and recordkeeping related to the sale of negotiable instruments (31 CFR § 1010.415). Furthermore, to the extent that any of the Company’s transactions constitute a “transmittal of funds” (31 CFR § 1010.100(ddd)) under FinCEN’s regulations, then the Company must also comply with the “Funds Transfer Rule” (31 CFR § 1010.410(e)) and the “Funds Travel Rule” (31 CFR § 1010.410(f)).
+7 Bank Secrecy Act Regulations - Definitions and Other Regulations Relating to Money Services Businesses, 76 FR 43585 (July 21, 2011).
+8 31 CFR § 1010.100(ff).
+9 31 CFR § 1010.100(ff)(5)(i)(A).
+10 31 CFR § 1010.100(ff)(5)(ii).
+11 See 31 CFR § 1010.100(ff)(5)(ii)(B); see also FIN-2013-R002 (“Whether a Company that Offers a Payment Mechanism Based on Payable-Through Drafts to its Commercial Customers is a Money Transmitter” - 11/13/2013). FIN-2013-R002 clarifies that for the payment processor exemption to apply, the entity must use a clearance and settlement system that intermediates solely between BSA regulated institutions.
+12 See FIN-2008-R007 (“Whether a Certain Operation Protecting On-line Personal Financial Information is a Money Transmitter” - 06/11/2008); FIN-2008-R004 (“Whether a Foreign Exchange Consultant is a Currency Dealer or Exchanger or Money Transmitter” - 05/09/2008); FIN-2008-R003 (“Whether a Person That is Engaged in the Business of Foreign Exchange Risk Management is a Currency Dealer or Exchanger or Money Transmitter” - 05/09/2008); and FIN-2008-R002 (“Whether a Foreign Exchange Dealer is a Currency Dealer or Exchanger or Money Transmitter” - 05/09/2008). 
+13 We caution the Company about incorporating into its comprehensive risk assessment the delicate balance between helping merchants avoid losses due to the fluctuation of their currencies of legal tender because of inflationary trends or devaluation, on the one hand, and collaboration with their potential evasion of foreign exchange control regulations applicable in their jurisdictions, on the other.
+"
+REGULATION E PROPOSED RULE,Description,CFPB proposes new rule relating to prepaid market disclosures that may apply to virtual currency and related products / services (November 2014)
+Definition,Description,"Virtual currencies are a kind of electronic money. That means when you buy a virtual currency you don’t get an actual coin or bill that you can hold in your hands. Instead, you receive electronic units that many people may agree to accept and treat like dollars, euros, or other forms of money. But virtual currencies aren’t regular money. To begin with, virtual currencies are not issued or backed by the United States or any other government or central bank. No one is required to accept them as payment or to exchange them for traditional currencies. To work, they depend on the processing power of vast networks of unidentified, private computers around the world, which maintain and update a public ledger called the “blockchain.” (Think of it as a public spreadsheet.)
+Further, virtual currencies are not kept in banks or credit unions. In order to use virtual currencies, you need to store them in a ""digital wallet,"" which are identified by your ""public keys."" To access the virtual currency in your digital wallet, you use ""private keys."" (Your private keys are random sequences of 64 letters and numbers that should be kept secret; your public keys are corresponding letter/number sequences that everyone can see on the blockchain.) If you want to send someone your virtual currency, for example as payment, you use the private keys to unlock your digital wallet. In many ways, your private keys are your virtual currency so keeping your private keys secret is critical to owning and using virtual currency. You can store and protect your private keys yourself or entrust them to a company called a wallet provider to protect them for you. You can learn more about how virtual currencies work at http://www.fatf-gafi.org/topics/ methodsandtrends/documents/virtual-currencydefinitions-aml-cft-risk.html.
+"
+Awareness of Risks,Description,"If you are interested in using or buying virtual currencies, you should be aware of the associated risks: 
+Hackers. Virtual currencies are targets for highly sophisticated hackers, who have been able to breach advanced security systems. 
+Fewer protections. If you trust someone else to hold your virtual currencies and something goes wrong, that company may not offer you the kind of help you expect from a bank or debit or credit card provider. 
+Cost. Virtual currencies can cost consumers much more to use than credit cards or even regular cash. 
+Scams. Fraudsters are taking advantage of the hype surrounding virtual currencies to cheat people with fake opportunities. 
+So before you get involved, it’s important to know what can go wrong.
+"
+Know who you’re dealing with,Description,"If something goes wrong with your purchase of
+virtual currencies, do you know how to contact
+the seller? Some virtual currency exchanges do
+not identify their owners, their phone numbers
+and addresses, or even the countries where they
+are located. Ask yourself: In any other business
+transaction, would you trust these people with your
+money? Do you know what your contractual rights
+would be (or how you would enforce them) if the
+seller doesn’t deliver what you purchased? "
+Understand what the actual costs will be,Description,"For example, do you know what the relevant
+exchange rate will be and how it was determined?
+Are there any mark-ups to the exchange rate or
+other fees? How long will the transaction take to
+complete? Do you know what will happen if rates
+change before the exchange is made?"
+Bitcoin “ATMs” are not ATMs at all,Description,"Bitcoin kiosks are machines, connected to the
+Internet, that allow you to insert cash in exchange
+for Bitcoins (which they can give you as a slip of
+paper or by moving money to your public key on
+the blockchain). They may look like traditional ATMs,
+but unlike ATMs that you may associate with your
+checking and savings accounts, Bitcoin kiosks do
+not connect to your bank and may lack many of the
+safeguards you would expect. They may also
+charge high transaction fees – media reports describe
+transaction fees as high as 7% and exchange rates
+$50 over rates you could get elsewhere."
+Be prepared for large price fluctuations,Description,"In 2013, Bitcoin’s price fell as much as 61% in a
+single day. In 2014, the one-day price drop has
+been as big as 80%. "
+Virtual currencies are still experimental,Description,"Virtual currencies, like Bitcoin, are still in active development. There are big issues that have yet to be resolved. In particular, the critical component of the entire system—the public ledger known as the blockchain—is maintained by vast unidentified private computer networks spread all over the world. It is possible that elements of these networks could abuse the power that comes with maintaining the ledger, for example by undoing transactions that you thought were finalized."
+"If it seems too good to be true, it may be",Description,"Many criminals have seized upon the press and
+enthusiasm relating to virtual currency to create
+new versions of old scams. In early 2014, the U.S.
+Securities and Exchange Commission sued the
+organizer of an alleged Ponzi scheme in Texas
+that purportedly advertised an “investment
+opportunity” that promised up to 7% interest per
+week. Instead, invested Bitcoins were allegedly
+used to pay existing investors and the organizer’s
+personal expenses. Like any other investment, do
+your due diligence before giving someone money.
+The U.S. Securities and Exchange Commission has
+issued important warnings about virtual currency
+investment scams, which you can read at www.
+sec.gov/investor/alerts/ia_virtualcurrencies.pdf
+and www.sec.gov/oiea/investor-alerts-bulletins/
+investoralertsia_bitcoin.html. "
+Transactions may not be entirely anonymous,Description,"Information about each and every Bitcoin
+transaction is publicly shared and stored forever.
+Persistent, motivated people will likely be able to
+link your transactions to, among other things, your
+other transactions and public keys, as well as to
+your computer’s IP address. So it is possible that
+others will be able to estimate both how much
+Bitcoin you own and where you are. "
+You can be hacked,Description,"If you use virtual currency, the data on your
+computer or phone can be an attractive target to
+hackers. If someone gets access to your computer
+(for example, using a “Trojan Horse” virus or other
+malware), they can get your private keys and,
+thereby, steal your virtual currency. 
+"
+You are on your own,Description,"With a traditional bank account or payment card,
+if someone breaches your account, your bank or
+payment card company will help you recover some
+or all of your funds. If you’re storing your virtual
+currencies on your own computer, you’re basically
+on your own if your virtual currency is stolen. There
+is no other party to help you. "
+"Lose private keys, Lose funds forever",Description,"If you store your virtual currency yourself, you
+can lose your funds without being hacked. If you
+lose your private keys, you have lost all access to
+your funds. No one can help you with password
+reminders and no one will refund your loss. Some
+people store their private keys offline on a USB
+key, external hard drive, or even paper. But if they
+haven’t made a backup copy and they lose that USB
+key, hard drive, or piece of paper (or spill a glass of
+water on it), they lose those funds forever."
+The government does not insure accounts,Description,"The Federal Deposit Insurance Corporation or
+the National Credit Union Share Insurance Fund
+typically protects your funds if a bank or credit
+union fails. But this doesn’t apply to virtual currency
+accounts. So, if an exchange or wallet company
+fails—and many have failed—the government won’t
+cover your losses. 
+"
+Be prepared to protect yourself from hackers,Description,"Are you using your wallet provider’s recommended
+practices on securing your login and password? Are
+you careful to avoid sharing your access credentials,
+inadvertently or otherwise? Watch out for fake
+websites or e-mails that may try to trick you into
+turning over your login and password, by mimicking
+your wallet’s website (sometimes referred to
+as ""phishing"" or ""smishing""). The Federal Trade
+Commission offers useful additional information
+about phishing scams at www.consumer.ftc.gov/
+media/game-0011-phishing-scams."
+"If connected to Internet, can be hacked",Description,"Do you know how your wallet company stores its
+customers’ virtual currencies or if their security
+systems have been audited? There have already
+been numerous reports of hackers successfully
+getting access to peoples’ phones and computers,
+allowing them to bypass systems that require both
+forms of identity authentication."
+Risks of linking bank account with digital wallet,Description,"Hackers that compromise your digital wallet
+account may not just empty it of your virtual
+currency – they may also pull funds (like U.S. dollars)
+from your traditional bank account if you have
+linked it to your digital wallet."
+Read your agreement with your wallet provider,Description,"With a traditional bank account or payment card,
+the bank or payment card company will generally
+return your funds or reverse your charges if
+someone makes an unauthorized transfer from
+your account. In contrast, virtual currency wallet
+companies may disclaim responsibility for replacing
+your virtual currency if it is stolen on their watch."
+Re-read your agreement carefully,Description,"If your wallet company does promise to reimburse
+you for unauthorized transactions, will they make
+the refund in virtual currency or U.S. dollars?
+What happens if there’s been a big exchange rate
+increase or decrease in the interim – who gets the
+benefit of the difference in exchange rates, you
+or your wallet provider? If your wallet provider
+offers insurance, what exactly does the insurance
+cover and what does it provide when the coverage
+applies? "
+Mistakes can be extremely costly,Description,"When using virtual currencies to pay for goods
+or services, if you don’t enter the recipient’s
+64-character public key perfectly, you will send
+the funds to the wrong person. If you’re not using
+a hosted wallet provider (a service that helps
+manage your private keys), there’s no mechanism
+for stopping the payment or getting the money
+back. And if you do use a hosted wallet provider,
+the provider may disclaim responsibility for helping
+you get your funds back."
+Status as legal tender in any jurisdiction,Description,"No party is required by law to accept payment in
+virtual currencies. While the number of stores and
+online retailers that accept virtual currencies as
+payment is increasing, the current universe is still
+very limited.
+Also, the tax treatment can be complicated. If you
+spend (or sell) your virtual currency, you have to
+keep track of your taxable gains (and possibly your
+losses) so you can report them on your tax filings.
+The Internal Revenue Service has issued important
+guidance relating to virtual currencies, which you
+can access at www.irs.gov/uac/Newsroom/IRSVirtual-Currency-Guidance."
+Know how the merchant does business,Description,"If you buy something with virtual currency you may
+be paying more than you would pay if you paid in
+dollars. Know how the merchant sets its exchange
+rate and look for mark-ups or other fees. Further,
+not all merchants that accept virtual currency have
+policies outlining guarantees for consumers when
+purchases go wrong. If you request a refund, are
+they going to reimburse you in virtual currency or
+U.S. dollars? Again, who gets the benefit of a large
+exchange rate spike or drop in the interim – you or
+the merchant?"
+NOTIFICATION (OVERVIEW),Description,"The Internal Revenue Service today issued a notice providing answers to frequently asked questions (FAQs) on virtual currency, such as bitcoin. These FAQs provide basic information on the U.S. federal tax implications of transactions in, or transactions that use, virtual currency.
+In some environments, virtual currency operates like “real” currency -- i.e., the coin and paper money of the United States or of any other country that is designated as legal tender, circulates, and is customarily used and accepted as a medium of exchange in the country of issuance -- but it does not have legal tender status in any jurisdiction.
+The notice provides that virtual currency is treated as property for U.S. federal tax purposes.  General tax principles that apply to property transactions apply to transactions using virtual currency.  Among other things, this means that:
+Wages paid to employees using virtual currency are taxable to the employee, must be reported by an employer on a Form W-2, and are subject to federal income tax withholding and payroll taxes.
+Payments using virtual currency made to independent contractors and other service providers are taxable and self-employment tax rules generally apply.  Normally, payers must issue Form 1099.
+The character of gain or loss from the sale or exchange of virtual currency depends on whether the virtual currency is a capital asset in the hands of the taxpayer.
+A payment made using virtual currency is subject to information reporting to the same extent as any other payment made in property. "
+PURPOSE OF NOTICE,Description,"This notice describes how existing general tax principles apply to transactions using 
+virtual currency. The notice provides this guidance in the form of answers to frequently 
+asked questions. "
+DEFINITION/TREATMENT,Description,"The Internal Revenue Service (IRS) is aware that “virtual currency” may be used to pay 
+for goods or services, or held for investment. Virtual currency is a digital representation 
+of value that functions as a medium of exchange, a unit of account, and/or a store of 
+value. In some environments, it operates like “real” currency -- i.e., the coin and paper 
+money of the United States orof any other country that is designated as legal tender, 
+circulates, and is customarily used and accepted as a medium of exchange in the 
+country of issuance -- but it does not have legal tender status in any jurisdiction. 
+Virtual currency that has an equivalent value in real currency, or that acts as a 
+substitute for real currency, is referred to as “convertible” virtual currency. Bitcoin is one 
+example of a convertible virtual currency. Bitcoin can be digitally traded between users 
+and can be purchased for, or exchanged into, U.S. dollars, Euros, and other real or 
+virtual currencies. For a more comprehensive description of convertible virtual 
+currencies to date, see Financial Crimes Enforcement Network (FinCEN) Guidance on 
+the Application of FinCEN’s Regulations to Persons Administering, Exchanging, or 
+Using Virtual Currencies(FIN-2013-G001, March 18, 2013). "
+APPLICABILITY/LIMITATION OF NOTICE,Description,"In general, the sale or exchange ofconvertible virtual currency,or the use of convertible 
+virtual currency to pay for goods or servicesin a real-world economy transaction, has 
+tax consequences that may result in a tax liability. This notice addresses only the U.S. 
+federal tax consequences of transactions in, ortransactions that use, convertible virtual 
+currency, and the term “virtual currency” as used in Section 4 refers only to convertible 
+virtual currency. No inference should be drawn with respect to virtual currencies not 
+described in this notice. For purposes of the FAQs in this notice, the taxpayer’s functional currency is assumed 
+to be the U.S. dollar, the taxpayer isassumed to use the cash receipts and 
+disbursements method of accounting and the taxpayer is assumed not to be under 
+common control with any other party to a transaction. "
+TREATMENT FOR TAXATION,Description,"Q-1: How is virtual currency treated for federal tax purposes? 
+A-1: For federal tax purposes, virtual currency is treated as property. General tax 
+principles applicable to property transactions apply to transactions using virtual 
+currency. 
+Q-2: Is virtual currency treated as currency for purposes of determining whether 
+a transaction results in foreign currency gain or loss under U.S. federal tax laws? 
+A-2: No. Under currently applicable law, virtual currency is not treated as currency that 
+could generate foreign currency gain or loss for U.S. federal tax purposes. 
+"
+COMPUTING GROSS INCOME,Description,"Q-3: Must a taxpayer who receives virtual currency as payment for goods or 
+services include in computing gross income the fair market value of the virtual 
+currency? 
+A-3: Yes. A taxpayer who receives virtual currency as payment for goods or services 
+must, in computing gross income, include the fair market value of the virtual currency, 
+measured in U.S. dollars, as of the date that the virtual currency was received. See 
+Publication 525, Taxable and Nontaxable Income, for more information on 
+miscellaneous income from exchanges involving property or services. 
+"
+BASIS OF CURRENCY (MARKET VALUE),Description,"Q-4: What is the basis of virtual currency received as payment for goods or 
+services in Q&A-3? 
+A-4: The basis of virtual currency that a taxpayer receives as payment for goods or 
+services in Q&A-3 is the fair market value of the virtual currency in U.S. dollars as of the 
+date of receipt. See Publication 551, Basis of Assets, for more information on the 
+computation of basis when property is received for goods or services. "
+DETERMINATION OF VALUE,Description,"Q-5: How is the fair market value of virtual currency determined? 
+A-5: For U.S. tax purposes, transactions using virtual currency must be reported in 
+U.S. dollars. Therefore, taxpayers will be required to determine the fair market value of 
+virtual currency in U.S. dollars as of the date of payment or receipt. If a virtual currency 
+is listed on an exchange and the exchange rate is established by market supply and 
+demand, the fair market value of the virtual currency is determined by converting the 
+virtual currency into U.S. dollars (or intoanother real currency which in turn can be 
+converted into U.S. dollars) at the exchange rate, in a reasonable manner that is 
+consistently applied. "
+CRITERIA FOR GAIN/LOSS,Description,"Q-6: Does a taxpayer have gain or loss upon an exchange of virtual currency for 
+other property? 
+A-6: Yes. If the fair market value of property received in exchange for virtual currency 
+exceeds the taxpayer’s adjusted basis of the virtual currency, the taxpayer has taxable 
+gain. The taxpayer has a loss if the fair market value of the property received is less 
+than the adjusted basis ofthe virtual currency. See Publication 544, Sales and Other 
+Dispositions of Assets, for information about the tax treatment of sales and exchanges, 
+such as whether a loss is deductible. "
+TYPE OF GAIN/LOSS,Description,"Q-7: What type of gain or loss does a taxpayer realize on the sale or exchange of 
+virtual currency? 
+A-7:The character of the gain or loss generally depends on whether the virtual 
+currency is a capital asset in the hands of the taxpayer. A taxpayer generally realizes 
+capital gain or loss on the saleor exchange of virtual currency that is a capital asset in 
+the hands of the taxpayer. For example, stocks, bonds, and other investment property 
+are generally capital assets. A taxpayer generally realizes ordinary gain or loss on the 
+sale or exchange of virtual currency that isnot a capital asset in the hands of the 
+taxpayer. Inventory and other property held mainly for sale to customers in a trade or 
+4 
+business are examples of property that is nota capital asset. See Publication 544 for 
+more information about capital assets and the character of gain or loss. "
+MINING' AS A PERSONAL GAIN,Description,"Q-8: Does a taxpayer who “mines” virtual currency (for example, uses computer 
+resources to validate Bitcoin transactionsand maintain the public Bitcoin 
+transaction ledger) realize gross incomeupon receipt of the virtual currency 
+resulting from those activities? 
+A-8:Yes, when a taxpayer successfully “mines” virtual currency, the fair market value 
+of the virtual currency as ofthe date of receipt is includible in gross income. See 
+Publication 525, Taxable and Nontaxable Income, for more information on taxable 
+income."
+MINING' AS A TRADE/BUSINESS,Description,"Q-9: Is an individual who “mines” virtual currency asa trade or business subject 
+to self-employment tax on the income derived from those activities? 
+A-9:If a taxpayer’s “mining” ofvirtual currency constitutes a trade or business, and the 
+“mining” activity is not undertaken by the taxpayer as an employee, the net earnings 
+from self-employment (generally, gross income derived from carrying on a trade or 
+business less allowable deductions) resulting from those activities constitute selfemployment income and are subject to the self-employment tax. See Chapter 10 of 
+Publication 334, Tax Guide for Small Business, for more information on selfemployment tax and Publication 535, Business Expenses, for more information on 
+determining whether expenses are from a business activity carried on to make a profit. "
+WAGES BY EMPLOYEES,Description,"Q-11: Does virtual currency paid by an employer as remuneration for services 
+constitute wages for employment tax purposes? 
+A-11: Yes. Generally, the medium in which remuneration for services is paid is 
+immaterial to the determination of whether the remuneration constitutes wages for 
+employment tax purposes. Consequently, the fair market value of virtual currency paid 
+as wages is subject to federal income tax withholding, Federal Insurance Contributions 
+Act (FICA) tax, and Federal Unemployment Tax Act (FUTA) tax and must be reported 
+on Form W-2, Wage and Tax Statement. See Publication 15 (Circular E), Employer’s 
+Tax Guide, for information on the withholding, depositing, reporting, and paying of 
+employment taxes.
+"
+INCOME FOR SELF-EMPLOYMENT,Description,"Q-10: Does virtual currency received by an independent contractor for 
+performing services constitute self-employment income? 
+A-10: Yes. Generally, self-employment incomeincludes all gross income derived by 
+an individual from any trade or business carried on by the individual as other than an 
+employee. Consequently, the fair market value of virtual currency received for services 
+performed as an independent contractor, measured in U.S. dollars as of the date of 
+receipt, constitutes self-employment income and is subject to the self-employment tax. 
+See FS-2007-18, April 2007, Business or Hobby? Answer Has Implications for 
+Deductions,for information on determining whether an activity is a business or a hobby."
+COMPUTING GROSS INCOME,Description,"Q-3: Must a taxpayer who receives virtual currency as payment for goods or 
+services include in computing gross income the fair market value of the virtual 
+currency? 
+A-3: Yes. A taxpayer who receives virtual currency as payment for goods or services 
+must, in computing gross income, include the fair market value of the virtual currency, 
+measured in U.S. dollars, as of the date that the virtual currency was received. See 
+Publication 525, Taxable and Nontaxable Income, for more information on 
+miscellaneous income from exchanges involving property or services. 
+"
+QUALIFYING FOR BACKUP WITHHOLDING,Description,"Q-14: Are payments madeusing virtual currency subject to backup withholding? 
+A-14: Payments made using virtual currency are subject to backup withholding to the 
+same extent as other payments made in property. Therefore, payors making reportable 
+payments using virtual currency must solicit a taxpayer identification number (TIN) from 
+the payee. The payor must backup withhold from the payment if a TIN is not obtained 
+prior to payment or if the payor receives notification from the IRS that backup 
+withholding is required. See Publication 1281, Backup Withholding for Missing and 
+Incorrect Name/TINs, for more information."
+CRITERIA FOR REPORTING,Description,"Q-12: Is a payment made using virtual currency subject toinformation reporting? 
+A-12: A payment made using virtual currency is subject to information reporting to the 
+same extent as any other payment made in property. For example, a person who in the 
+course of a trade or business makes a payment of fixed and determinable income using 
+virtual currency with a value of $600 or more toa U.S. non-exempt recipient in a taxable 
+year is required to report the payment tothe IRS and to the payee. Examples of 
+payments of fixed and determinable income include rent, salaries, wages, premiums, 
+annuities, and compensation. "
+FILING INFO. ON TAX RETURNS,Description,"Q-13: Is a person who in the course of a trade or business makes a payment 
+using virtual currency worth $600 or moreto an independent contractor for 
+performing services required to file aninformation return with the IRS? 
+A-13: Generally, a person who in the course of a trade or business makes a payment 
+of $600 or more in a taxable year to an independent contractor for the performance of 
+services is required to report that paymentto the IRS and to the payee on Form 1099-MISC, Miscellaneous Income. Payments of virtual currency required to be reported on 
+Form 1099-MISC should be reported using the fairmarket value of the virtual currency 
+in U.S. dollars as of the date of payment. The payment recipient may have income 
+even if the recipient does notreceive a Form 1099-MISC. See the Instructions to Form 
+1099-MISC and the General Instructions for Certain Information Returns for more 
+information. For payments to non-U.S. persons, see Publication 515, Withholding of 
+Tax on Nonresident Aliens and Foreign Entities."
+THIRD-PARTY SETTLORS,Description,"Q-15: Are there IRS information reporting requirements for a person who settles 
+payments made in virtual currency on behalf of merchants that accept virtual 
+currency from their customers? 
+A-15: Yes, if certain requirements are met. In general, a third party that contracts with 
+a substantial number of unrelated merchants to settle payments between the merchants 
+and their customers is a third party settlement organization (TPSO). A TPSO is 
+required to report payments madeto a merchant on a Form 1099-K, Payment Card and 
+Third Party Network Transactions, if, for the calendar year, both (1) the number of 
+transactions settled for the merchant exceeds 200, and (2) the gross amount of 
+payments made to the merchant exceeds $20,000. When completing Boxes 1, 3, and 
+5a-1 on the Form 1099-K, transactions where the TPSO settles payments made with 
+virtual currency are aggregated with transactions where the TPSO settles payments 
+made with real currency to determine the total amounts to be reported in those boxes. 
+When determining whether the transactions are reportable, the value of the virtual 
+currency is the fair market value of the virtual currency in U.S. dollars on the date of 
+payment. 
+See The Third Party Information Reporting Center, http://www.irs.gov/TaxProfessionals/Third-Party-Reporting-Information-Center, for more information on 
+reporting transactions on Form 1099-K. 
+"
+CONTACT INFORMATION,Description,"The principal author of this notice is Keith A. Aqui of the Office of Associate Chief 
+Counsel (Income Tax & Accounting). For further information about income tax issues 
+addressed in this notice, please contact Mr. Aqui at (202) 317-4718; for further 
+information about employment tax issues addressed in this notice, please contact Mr. 
+Neil D. Shepherd at (202) 317- 4774; for further information about information reporting 
+issues addressed in this notice, please contact Ms. Adrienne E. Griffin at (202) 317- 
+6845; and for further information regarding foreign currency issues addressed in this 
+notice, please contact Mr. Raymond J. Stahl at (202) 317- 6938. These are not toll-free 
+calls. "
+FEEDBACK/COMMENTS/SUGGESTIONS,Description,"The Treasury Department and the IRS recognizethat there may be other questions 
+regarding the tax consequences of virtual currency not addressed in this notice that 
+warrant consideration. Therefore, the Treasury Department and the IRS request 
+comments from the public regarding other types or aspects of virtual currency 
+transactions that should be addressed in future guidance. 
+Comments should be addressed to: 
+2 
+Internal Revenue Service 
+Attn: CC:PA:LPD:PR(Notice 2014-21) 
+Room 5203 
+P.O. Box 7604 
+Ben Franklin Station 
+Washington, D.C. 20044 
+or hand delivered Monday through Friday between the hours of 8 A.M. and 4 P.M. to: 
+Courier’s Desk 
+Internal Revenue Service 
+Attn: CC:PA:LPD:PR(Notice 2014-21) 
+1111 Constitution Avenue, N.W. 
+Washington, D.C. 20224 
+Alternatively, taxpayers may submit comments electronically via e-mail to the following 
+address: Notice.Comments@irscounsel.treas.gov. Taxpayers should include “Notice 
+2014-21” in the subject line. All comments submitted by the public will be available for 
+public inspection and copying in their entirety. "
+SEC (SECURITIES),Description,"The US Securities and Exchange Commission (SEC) hasn’t issued solid regulations on virtual currencies, but its Office of Investor Education and Advocacy published an investor alert to warn people about fraudulent investment schemes involving bitcoin. In particular, it warned of Ponzi schemes, after charging Texas resident Trendon T Shavers (aka ‘pirateat40’), founder and operator of Bitcoin Savings and Trust, with allegedly raising 700,000 bitcoins by promising investors up to 7% weekly interest."
+CFTC (COMMODITIES),Description,"The US Commodity Futures Trading Commission (CTFC), which looks after financial derivatives, hasn’t announced regulation yet, but has made it clear that it could if it wanted to.
+Bitcoin likely a commodity under the Commodity Exchange Act (“CEA”): CEA § 1a(9): “The term ‘commodity’ means…all services, rights, and interests (except motion picture box office receipts, or any index, measure, value or data related to such receipts) in which contracts for future delivery are presently or in the future dealt in.” CFTC will / stands ready to use anti-manipulation authority in spot market.
+"

@@ -2,6 +2,16 @@
 
 angular.module('kishoreWebApp')
   .directive('topicPanel', function ($http, dialogs) {
+
+    var filteredNodes = [
+      "DOCUMENTATION STANDARDS", 
+      "CONSTRUCTION STANDARDS", 
+      "DESIGN STANDARDS", 
+      "PRODUCT STANDARDS", 
+      "QUALITY STANDARDS", 
+      "TEST STANDARDS"
+    ];
+
     return {
       templateUrl: 'app/directives/topic-panel/topic-panel.html',
       restrict: 'E',
@@ -9,8 +19,18 @@ angular.module('kishoreWebApp')
         onTopicSelected: '&'
       },
       link: function (scope, element, attrs) {
+        var returnNodes = [];
         $http.get('/api/nodes', {params: {parentId: '', sortBy: 'name'}}).success(function(nodes) {
-          scope.topics = nodes;
+            // filter nodes for the left navigation (only used in design standards)
+            if (nodes) {
+                for (var i=0; i < nodes.length; i++) {
+                    var node = nodes[i];
+                    if (_.indexOf(filteredNodes, node.name) !== -1) {
+                        returnNodes.push(node);
+                    }
+                }
+                scope.topics = returnNodes;
+            }
         });
 
         scope.topicTabClick = function(topic){

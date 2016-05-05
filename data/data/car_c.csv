@@ -1,0 +1,682 @@
+INTRODUCTION/BACKGROUND,Description,"America is at a historic turning point for automotive travel. Motor vehicles and drivers’ 
+relationships with them are likely to change significantly in the next ten to twenty years, perhaps 
+more than they have changed in the last one hundred years. Recent and continuing advances in 
+automotive technology and current research on and testing of exciting vehicle innovations have 
+created completely new possibilities for improving highway safety, increasing environmental 
+benefits, expanding mobility, and creating new economic opportunities for jobs and investment. 
+The United States is on the threshold of a period of dramatic change in the capabilities of, and 
+expectations for, the vehicles we drive. In fact, many are inspired by the vision that the vehicles 
+will do the driving for us. 
+Although this Statement focuses on the enormous safety potential of these new technologies, 
+they offer an even wider range of possible benefits. Vehicle control systems that automatically 
+accelerate and brake with the flow of traffic can conserve fuel more efficiently than the average 
+driver. By eliminating a large number of vehicle crashes, highly effective crash avoidance 
+technologies can reduce fuel consumption by also eliminating the traffic congestion that crashes 
+cause every day on our roads. Reductions in fuel consumption, of course, yield corresponding 
+reductions in greenhouse gas emissions. To the extent vehicles can communicate with each 
+other and with the highway infrastructure, the potential for safer and more efficient driving will 
+be increased even more. Drivers—or vehicles themselves—will be able to make more intelligent 
+route selections based on weather and traffic data received by the vehicle in real time. Mobility 
+for those with a range of disabilities will be greatly enhanced if the basic driving functions can 
+be safely performed by the vehicle itself, opening new windows for millions of people.
+Preventing significant numbers of crashes will, in addition to relieving the enormous emotional 
+toll on families, also greatly reduce the enormous related societal costs—lives lost, hospital 
+stays, days of work missed, and property damage—that total in the hundreds of billions of 
+dollars each year. Moreover, these dramatic changes will offer significant new opportunities for 
+investments in the underlying technologies and employment in the various industries that 
+develop, manufacture, and maintain them. 
+To help ensure that these economic, environmental, mobility, and safety benefits are more likely 
+to emerge from the current streams of innovation, all interested parties need to work 
+cooperatively. The National Highway Safety Administration (NHTSA) looks forward to 
+working with other stakeholders to engender that cooperation and chart a steady course forward. 
+This statement, however, focuses on the related safety issues that NHTSA is responsible for 
+addressing. 
+We are issuing this statement to help states implement this technology safely so that its full 
+benefits can be realized. Articulating our views on these safety issues now is, we believe, a very 
+important element of charting that course, for confusion or disarray on the safety issues would be 
+a significant impediment to the development of these technologies.  Moreover, as several states 
+step forward to become test beds for some of the most innovative automotive technologies, they, 
+as well as companies seeking to develop the technologies, have asked NHTSA to provide 
+recommendations on how to safely conduct such testing on public highways.  Accordingly, 
+while the larger dialogue with the many stakeholders progresses and takes further shape, we 
+present here our views on the major safety issues related to the development of vehicle 
+automation."
+SCOPE/PURPOSE,Description,"NHTSA is responsible for developing, setting, and enforcing Federal motor vehicle safety 
+standards (FMVSSs) and regulations for motor vehicles and motor vehicle equipment. NHTSA 
+also is responsible for issuing and enforcing motor vehicle fuel economy standards and in 
+exercising that authority works closely with the Environmental Protection Agency, which has 
+parallel authority with regard to greenhouse gas emissions from vehicles. 
+The purpose of the agency’s safety programs is to reduce or mitigate motor vehicle crashes and 
+their attendant deaths and injuries. NHTSA is encouraged by the new automated vehicle 
+technologies being developed and implemented by automakers and others. These technologies
+have the potential to reduce significantly the many thousands of fatalities and injuries that occur 
+each year as a result of motor vehicle crashes.  As NHTSA’s research and experience develop, 
+NHTSA will determine whether it should encourage and/or require application of the most 
+promising crash avoidance technologies through regulation.
+This document:
+•  Provides a description of developments in automated driving and explains the levels of 
+automation defined by NHTSA.
+•  Provides an overview of NHTSA’s automated research program.
+•  Provides recommended principles that States may wish to apply as part of their 
+considerations for driverless vehicle operation, especially with respect to testing and 
+licensing. 
+NHTSA intends to regularly review and update this document as necessary to provide additional 
+clarity, reflect new findings, and outline any regulatory activity that the agency may pursue with 
+respect to automated vehicles. As discussed above, we look forward to working with 
+stakeholders on these issues.
+Recently, research activities by several companies to develop “autonomous” (self-driving) 
+vehicles that can perform certain driving functions automatically have captured the nation’s 
+attention.  Several states have acted to encourage development of self-driving vehicles by 
+enacting legislation that expressly permits their operation under certain conditions and a 
+significant number of additional states are considering similar legislation. 
+At the same time, vehicle manufacturers have begun to offer or announced plans to offer in the 
+next several model years certain types of automated crash avoidance safety systems as features 
+on new vehicles. NHTSA has been actively involved in researching these advanced 
+technologies, which rely on in-vehicle sensors and cameras to obtain safety-critical data. For 
+example, NHTSA is engaged in research to evaluate the effectiveness of currently available 
+automated braking systems in avoiding or mitigating crashes. As part of this research, the 
+agency is developing test procedures to evaluate the technologies and methods to assess their 
+safety benefits.
+Also, NHTSA and other Department of Transportation agencies, in conjunction with the auto 
+industry, have been conducting in-depth research and demonstration of vehicle-to-vehicle (V2V) 
+communications technology, which offers substantial crash avoidance possibilities, particularly 
+when linked to active in-vehicle crash avoidance systems.
+Accordingly, three distinct but related streams of technological change and development are 
+occurring simultaneously: (1) in-vehicle crash avoidance systems that provide warnings and/or 
+limited automated control of safety functions; (2) V2V communications that support various 
+crash avoidance applications; and (3) self-driving vehicles.
+Given the confluence of these three streams of innovation, a fair amount of confusion has 
+developed in making distinctions between different concepts and in finding commonly 
+understood descriptions of categories. NHTSA finds that it is helpful to think of these emerging 
+technologies as part of a continuum of vehicle control automation.  The continuum, discussed
+below, runs from vehicles with no active control systems all the way to full automation and selfdriving.  While the agency is conducting research along the entire automation continuum, our 
+emphasis initially is on determining whether those crash avoidance and mitigation technologies 
+that are currently available (or soon to be available) are not only safe, but effective. However, 
+because these same technologies are the building blocks for what may one day lead to a 
+driverless vehicle, we have also begun research focused on safety principles that may apply to 
+even higher levels of automation, such as driver behavior in the context of highly automated 
+vehicle safety systems. At this point, it is too soon to reach conclusions about the feasibility of 
+producing a vehicle that can safely operate in a fully automated (or “driverless”) mode in all 
+driving environments and traffic scenarios. However, by ensuring that our research plan 
+includes the entire automation continuum, the agency strives to remain knowledgeable about the 
+full range of potential benefits and risks of increasing vehicle automation. "
+OVERVIEW,Description,"Automated vehicles are those in which at least some aspects of a safety-critical control function 
+(e.g., steering, throttle, or braking) occur without direct driver input. Vehicles that provide safety 
+warnings to drivers (forward crash warning, for example) but do not perform a control function 
+are, in this context, not considered automated, even though the technology necessary to provide 
+that warning involves varying degrees of automation (e.g., the necessary data are received and 
+processed, and the warning is given, without driver input). Automated vehicles may use onboard sensors, cameras, GPS, and telecommunications to obtain information in order to make 
+their own judgments regarding safety-critical situations and act appropriately by effectuating 
+control at some level. Accordingly, for purposes of this discussion, vehicles equipped with V2V 
+technology that provide only safety warnings are not automated vehicles, even though such 
+warnings by themselves can have significant safety benefits and can provide very valuable 
+information to augment active on-board safety control technologies. In fact, the realization of 
+the full potential benefits and broad-scale implementation of the highest level of automation may 
+conceivably rely on V2V technology as an important input to ensure that the vehicle has full 
+awareness of its surroundings.
+The definitions below cover the complete range of vehicle automation, ranging from vehicles 
+that do not have any of their control systems automated (level 0) through fully automated 
+vehicles (level 4). The agency has segmented vehicle automation into these five levels to allow 
+for clarity in discussing this topic with other stakeholders and to clarify the level(s) of 
+automation on which the agency is currently focusing its efforts. "
+LEVEL 0 - NO AUTOMATION,Description,"Level 0 – No-Automation. The driver is in complete and sole control of the primary 
+vehicle controls (brake, steering, throttle, and motive power) at all times, and is solely 
+responsible for monitoring the roadway and for safe operation of all vehicle controls. 
+Vehicles that have certain driver support/convenience systems but do not have control 
+authority over steering, braking, or throttle would still be considered “level 0” vehicles. 
+Examples include systems that provide only warnings (e.g., forward collision warning, 
+lane departure warning, blind spot monitoring) as well as systems providing automated 
+secondary controls such as wipers, headlights, turn signals, hazard lights, etc. Although a 
+vehicle with V2V warning technology alone would be at this level, that technology could 
+significantly augment, and could be necessary to fully implement, many of the 
+technologies described below, and is capable of providing warnings in several scenarios 
+where sensors and cameras cannot (e.g., vehicles approaching each other at 
+intersections)."
+LEVEL 1 - FUNCTION-SPECIFIC AUTOMATION,Description,"Level 1 – Function-specific Automation:  Automation at this level involves one or more 
+specific control functions; if multiple functions are automated, they operate 
+independently from each other. The driver has overall control, and is solely responsible 
+for safe operation, but can choose to cede limited authority over a primary control (as in 
+adaptive cruise control), the vehicle can automatically assume limited authority over a 
+primary control (as in electronic stability control), or the automated system can provide 
+added control to aid the driver in certain normal driving or crash-imminent situations
+(e.g., dynamic brake support in emergencies). The vehicle may have multiple capabilities 
+combining individual driver support and crash avoidance technologies, but does not 
+replace driver vigilance and does not assume driving responsibility from the driver. The 
+vehicle’s automated system may assist or augment the driver in operating one of the 
+primary controls – either steering or braking/throttle controls (but not both). As a result,
+there is no combination of vehicle control systems working in unison that enables the 
+driver to be disengaged from physically operating the vehicle by having his or her hands 
+off the steering wheel AND feet off the pedals at the same time.  Examples of functionspecific automation systems include: cruise control, automatic braking, and lane keeping."
+LEVEL 2 - COMBINED FUNCTION AUTOMATION,Description,"Level 2 - Combined Function Automation:   This level involves automation of at least 
+two primary control functions designed to work in unison to relieve the driver of control
+of those functions. Vehicles at this level of automation can utilize shared authority when 
+the driver cedes active primary control in certain limited driving situations.  The driver is 
+still responsible for monitoring the roadway and safe operation and is expected to be 
+available for control at all times and on short notice. The system can relinquish control 
+with no advance warning and the driver must be ready to control the vehicle safely. An 
+example of combined functions enabling a Level 2 system is adaptive cruise control in 
+combination with lane centering. The major distinction between level 1 and level 2 is 
+that, at level 2 in the specific operating conditions for which the system is designed, an 
+automated operating mode is enabled such that the driver is disengaged from physically 
+operating the vehicle by having his or her hands off the steering wheel AND foot off 
+pedal at the same time. "
+LEVEL 3 - LIMITED SELF-DRIVING AUTOMATION,Description,"Level 3 - Limited Self-Driving Automation:  Vehicles at this level of automation enable 
+the driver to cede full control of all safety-critical functions under certain traffic or 
+environmental conditions and in those conditions to rely heavily on the vehicle to 
+monitor for changes in those conditions requiring transition back to driver control. The 
+driver is expected to be available for occasional control, but with sufficiently comfortable 
+transition time.  The vehicle is designed to ensure safe operation during the automated 
+driving mode.  An example would be an automated or self-driving car that can determine 
+when the system is no longer able to support automation, such as from an oncoming 
+construction area, and then signals to the driver to reengage in the driving task, providing 
+the driver with an appropriate amount of transition time to safely regain manual control.
+The major distinction between level 2 and level 3 is that at level 3, the vehicle is designed 
+so that the driver is not expected to constantly monitor the roadway while driving."
+LEVEL 4 - FULL SELF-DRIVING AUTOMATION,Description,"Level 4 - Full Self-Driving Automation (Level 4): The vehicle is designed to perform all 
+safety-critical driving functions and monitor roadway conditions for an entire trip. Such 
+a design anticipates that the driver
+will provide destination or navigation input, but is not 
+expected to be available for control at any time during the trip. This includes both 
+occupied and unoccupied vehicles.  By design, safe operation rests solely on the 
+automated vehicle system."
+OVERVIEW/BACKROUND,Description,"NHTSA has been conducting research on vehicle automation for many years, and this research 
+has already led to regulatory and other policy developments. Our work on electronic stability 
+control (ESC), for example, led us to develop and issue a standard that made that Level 1 
+technology mandatory on all new light vehicles since MY 2011.  More recently, we issued a 
+proposal that would require ESC on heavy vehicles. We have done significant work on a range 
+of crash avoidance technologies such as lane departure warning and forward collision warning 
+(FCW). Along with ESC, we have included these two technologies as crash avoidance features 
+that are noted on equipped models in our New Car Assessment Program (NCAP) to encourage 
+consumers to consider choosing models with those technologies. We are currently engaged in 
+extensive research on automatic braking technologies (dynamic brake support and crash 
+imminent braking), which can be considered Level 1 technologies. Within the next year, the 
+agency will make a determination on whether either or both of these two automatic braking 
+technologies should be considered for rulemaking or for inclusion within the NCAP program. 
+Our current work involves development of test procedures and assessment of benefits for these 
+Level 1 technologies. Of course, we are also working very hard on V2V communications 
+technology, which may offer significant crash reduction benefits on its own or when coupled 
+with on-board warning and automated control systems.
+As we continue our work on Level 1 automation and our efforts to calculate the safety benefits 
+that those single-function systems may offer in the near term, we have begun or are planning 
+research on Levels 2 through 4 automation as well.  NHTSA is working cooperatively with other 
+DOT agencies on this research, given its relevance to the intermodal intelligent transportation 
+systems program.  Initially, the agency has identified three key areas where it has begun or plans 
+to conduct research for these more advanced automated vehicle systems.  These areas are human 
+factors research, development of system performance requirements, and addressing electronic 
+control system safety.  NHTSA's research will inform agency policy decisions, assist in 
+developing an overall set of requirements and standards for automated vehicles, identify any 
+additional areas that require examination, and build a comprehensive knowledge base for the 
+agency as automated system technologies progress."
+MISSION/GOALS,Description,"DOT and NHTSA policy is to facilitate and encourage wherever possible the 
+development and deployment of technologies with the potential to save lives. 
+To that end, NHTSA will use all available tools to determine the safety 
+potential of new technologies; to eliminate obstacles that would prevent or 
+delay technology innovations from realizing that safety potential; and to work 
+with industry, governmental partners at all levels, and other stakeholders to 
+develop or encourage new technologies and accelerate their adoption where 
+appropriate.
+The rapid development of emerging automation technologies means that 
+partially and fully automated vehicles are nearing the point at which widespread 
+deployment is feasible. Essential to the safe deployment of such vehicles is a 
+rigorous testing regime that provides sufficient data to determine safety 
+performance and help policymakers at all levels make informed decisions about 
+deployment. Industry plays a key role in this process by both conducting such 
+testing and in providing data that establish the safety benefits of automation 
+technologies that exceed the current level of roadway safety. Within six months, 
+NHTSA will propose best-practice guidance to industry on establishing 
+principles of safe operation for fully autonomous vehicles (vehicles at Level 4 
+on the scale established in NHTSA’s 2013 preliminary policy statement).
+DOT/NHTSA will continue to work with the States, with other governmental 
+entities and with industry to help ensure that this testing takes place in a way 
+that protects safety on today’s roads while increasing safety for tomorrow. The 
+agency will work with states to craft and propose model policy guidance that 
+helps policymakers address issues in both the testing and the wider operational 
+deployment of vehicles at advanced stages of automation and offers a nationally 
+consistent approach to autonomous vehicles. For policymakers at all levels, the 
+governing principal should be that technologies with proven, data-supported 
+benefits that would make roads safer should be encouraged. DOT/NHTSA is 
+committing to proposing this model policy within six months.
+NHTSA will continue its extensive research program to maintain its broad and 
+deep understanding of new technologies. This knowledge base is essential in 
+the agency’s efforts to determine what new tools might be necessary to ensure 
+advanced technologies achieve their life-saving potential. 
+NHTSA will continue its efforts, in concert with other entities within and 
+outside DOT, to incentivize the development and adoption of technologies 
+using vehicle-to-vehicle and vehicle-to-infrastructure communications, so that 
+Americans enjoy the full benefits of connected-vehicle safety technology.
+NHTSA will fully utilize its currently available regulatory tools, such as 
+interpretations and exemptions, to more rapidly enable safety innovations. The 
+agency encourages manufacturers to, when appropriate, seek use of NHTSA’s 
+existing exemption authority to field test fleets that can demonstrate the safety 
+benefits of fully autonomous vehicles. However, it is becoming clear that 
+existing NHTSA authority is likely insufficient to meet the needs of the time 
+and reap the full safety benefits of automation technology. Through these 
+processes, NHSTA will determine whether its authorities need to be updated to 
+recognize the challenges autonomous vehicles pose.
+This is an area of rapid change, which requires DOT and NHTSA to remain 
+flexible and adaptable as new information and technologies emerge. Amid that 
+rapid change, the North Star for DOT and NHTSA remains safety. All the 
+department’s activities in the area of automated and connected vehicles will 
+keep its life-saving mission as their focus."
+HUMAN FACTORS RESEARCH,Description,"Human Factors Research: This area of research will focus on human factors with the 
+goal of developing requirements for the driver-vehicle interface (DVI) such that drivers 
+can safely transition between automated and non-automated vehicle operation and that 
+any additional information relevant to the safe operation of the vehicle is effectively 
+communicated to the driver. The research will primarily focus on level 2 and 3 systems. 
+In addition, with new automated driving concepts emerging in which the driver is 
+interacting in potentially much different ways than is typical with current vehicles, driver 
+training needs will be evaluated.
+Main topics to be addressed as part of human factors research include: 
+•  Driver/vehicle interaction – Evaluating communication methods between driver and 
+vehicle to ensure safe vehicle operation
+•  Ensuring proper allocation of vehicle control functions between the driver and the 
+vehicle
+o  Division of labor and control authority – assuring that either the driver and/or 
+vehicle are in control all the time
+o  Transitions – investigating appropriate means of transferring control from 
+driver to vehicle and vice versa
+o  Override - evaluating override requirements such that the driver can always 
+or when appropriate override the automated system and regain control
+•  Driver acceptance – Factors leading to driver acceptance (false alarm rates, nuisance 
+warnings, automation system availability and reliability)
+•  Driver training – Evaluating training requirements that may be needed for level 2 and 
+3 systems
+•  Developing human factors research tools  – Developing the appropriate test and 
+evaluation tools (e.g. simulators, test vehicles, etc.) to evaluate driver and system 
+performance for various automated vehicle concepts
+As a first step toward completing research on these issues, the agency has initiated an 
+evaluation of emerging level 2 and level 3 system concepts to answer fundamental human 
+factors questions. The evaluation will examine how drivers react and perform in these 
+types of automated vehicles.  In addition, it will consider DVI concepts that may be 
+needed to ensure that drivers safely transition between automated driving and manual 
+operation of the vehicle. The initial research should address the following human factors 
+questions: 
+•  What is the driver performance profile over time in sustained (longer term) and 
+short-cycle (shorter term) automation?
+•  What are the risks from interrupting the driver’s involvement with secondary
+tasks when operating a Level 3 type automated vehicle? 
+•  What are the most effective hand-off strategies between the system and the driver 
+including response to faults and failures? 
+•  What are the most effective human-machine interface concepts, guided by human 
+factors best practices, which optimize the safe operation?
+One of the main end products of this initial research program would be recommendations 
+for what requirements are needed for the driver-vehicle interface to allow safe operation 
+and transition between automated and non-automated vehicle operation. We plan to 
+complete the first phase of this research in the next two years. "
+ELECTRONIC CONTROL SYSTEMS SAFETY,Description,"Electronic Control Systems Safety: A common element in all levels of automation is 
+safety-critical electronic control systems. While NHTSA generally regulates by 
+developing performance standards for specific vehicle systems or sub-systems to address 
+a specific type of safety risk (e.g., frontal collision), the centrality of electronic systems to 
+nearly all vehicle controls may require the agency to develop some type of requirements 
+for electronic control systems more generally to ensure their reliability and security. 
+NHTSA is well aware of relevant voluntary industry standards such as ISO 26262 (which 
+establishes uniform practices for achieving specific levels of safety integrity in complex 
+embedded control systems) and their importance in developing safety-critical systems. 
+Specifically, the agency’s work will focus on developing functional safety requirements
+as well as potential reliability requirements in the areas of diagnostics, prognostics, and 
+failure response (fail safe) mechanisms. In addition, NHTSA has initiated research on 
+vehicle cybersecurity, with the goal of developing an initial baseline set of requirements. 
+The first phase of this work, as funds permit, will take three to four years. At that time, 
+8
+NHTSA expects to be in a position to determine the need for standards for these safetycritical electronic control systems. This work will complement and support the agency 
+research to develop appropriate safety performance requirements for automated vehicles.
+Within the areas of safe reliability and cybersecurity of control systems, the following 
+topics will need to be addressed:
+Safe Reliability
+•  Functional safety - Defining functional safety requirements for electronic control 
+systems 
+•  Failure modes – Evaluating failure modes and associated severities
+•  Failure probability – Evaluating the likelihood of a failure to occur
+•  Diagnostics/prognostics – Evaluating the need and feasibility of enhanced capabilities 
+that can self-detect or predict failures and investigating how to communicate potential 
+system degradation to the driver 
+•  Redundancy – Investigating what additional hardware, software, data 
+communications, infrastructure, etc. may be needed to ensure the safety of highly 
+automated vehicles
+•  Availability (of the automated system) – Ability to perform even at a degraded level 
+in case of failure
+•  Certification – Requirements and processes to validate that the system is safe at 
+deployment and remains safe in operation, including vehicle software
+Cybersecurity
+•  Security – Capability of system to resist cyber attacks
+•  Risks – Potential gaps in the system that can be compromised by cyber attacks
+•  Performance – Effectiveness of security systems
+•  Unintended consequences – Impact of cybersecurity on performance of the system
+•  Certification – Method to assure that critical vehicle subsystems such as 
+communications are secure"
+DEVELOP SYSTEM PERFORMANCE REQUIREMENTS,Description,"Develop System Performance Requirements:  Research will be performed to support the 
+development of any potential technical requirements for automated vehicle systems. This 
+effort is expected to involve an analysis of the levels described above (levels 2-4) to 
+develop functional descriptions for automation systems that map to each of these levels. 
+Based on these functional descriptions, research to develop requirements will focus on 
+identifying applicable scenarios (use cases) for the automated system levels 2-4. Based 
+on a detailed analysis of the use cases, appropriate safety performance requirements 
+would be developed to ensure a minimum safe level of performance. As funding permits, 
+we would like to complete the first phase of this research in the next four years. In that 
+period, the aim is to develop basic safety requirements that we could consider for 
+adoption as standards applicable to any such systems that would be available for sale to 
+the public at that time. This research is complicated by the fact that only a few level 2 
+systems currently exist, even fewer level 3 systems exist and their technical details are 
+constantly in flux, and no level 4 systems are known to exist at this time.  It is expected 
+9
+that this area of research will leverage the results from both the human factors and 
+electronic control systems programs outlined above.
+The main topics that will need to be addressed include:
+•  Developing detailed functional descriptions for emerging level 2 and 3 operational 
+concepts.
+•  Data Analysis - Evaluate naturalistic data and crash data to determine the array of 
+real-world scenarios (use cases) that match to the functional descriptions of emerging 
+level 2 and 3 automated vehicle systems. 
+•  Evaluate constraints on level 2 and 3 system performance - Based on the functional 
+descriptions of emerging system concepts and the data analysis results, evaluate the 
+constraints on level 2 and 3 system performance that will result from various 
+operating scenarios (traffic dynamics), driver capabilities, environmental variations 
+(rain, snow, etc.), and roadway types/configurations.  This work will leverage results 
+from the human factors research area particularly with respect to evaluating driver 
+capabilities and the resulting constraints that may impose on level 2 and 3 systems. 
+•  Development of test and evaluation methods - Based on the real world scenarios (use 
+cases) that map to the functional description of the automated system, develop test 
+track tests and/or simulation approaches that can evaluate the performance of the 
+level 2 or level 3 systems relative to these use cases. 
+•  Determine the performance and operating envelope for emerging level 2 and 3 
+systems: Based on testing and/or simulation efforts, characterize the performance 
+envelope (i.e., appropriate operating boundaries) for each level 2 or 3 system. This 
+will include items like testing to determine maximum deceleration authority, 
+maximum lateral velocity, maximum yaw moment, and other vehicle dynamic 
+properties that are actively controlled by the automated system.  This will help 
+determine the level of autonomous authority that the vehicle is capable of achieving.    
+•  Leverage results from the electronic control systems research:
+o  Understand system failure modes for each automated system including active 
+safety technologies installed on the vehicle. 
+o  Identify points of failure for each automated system (braking, steering, etc.) 
+installed on the vehicle and determine how the systems react in both static and 
+dynamic situations.
+•  Develop objective performance tests and associated pass/fail criteria. 
+This research will inform the development of preliminary requirements for level 2 automation 
+and potentially for level 3 systems as well to the extent these systems are available.  It will also 
+provide the basic groundwork for understanding any additional level 3 and level 4 systems that 
+may be developed, since these will likely be based on level 2 technologies but be more highly 
+integrated and involve greatly advanced sensing capabilities. As level 3 and 4 systems become 
+available, similar research steps would be performed. 
+We note that this research program is not as yet separately funded and its full implementation 
+will depend on using available research funds unless additional funding is granted in accordance 
+with the administration’s budget request. "
+OVERVIEW/BACKROUND,Description,"Several states have enacted legislation expressly authorizing operation of “autonomous” vehicles 
+within their borders under certain conditions. Generally, these laws seem to contemplate vehicle 
+automation at Levels 3 and 4, as discussed above, i.e., some form of self-driving operation. 
+Accordingly, these recommendations are tailored to Levels 3 and 4 automation. 
+Further research is needed to fully understand the technical and human factors issues implicated 
+by self-driving vehicles. This guidance is therefore provisional and subject to reconsideration 
+and revision as appropriate, especially before any potential regulatory action – which must 
+appropriately balance the need to ensure motor vehicle safety with the flexibility to innovate.
+We offer these recommendations to state drafters of legislation and regulations governing the 
+licensing, testing, and operation of self-driving vehicles on public roads in order to encourage the 
+safe development and implementation of automated vehicle technology, which holds the 
+potential for significant long-term safety benefits.  In general, we believe that states are well 
+suited to address issues such as licensing, driver training, and conditions for operation related to 
+specific types of vehicles. NHTSA has considerable concerns however about detailed state 
+regulation on safety of self-driving vehicles, and does not recommend at this time that states 
+permit operation of self-driving vehicles for purposes other than testing.  Thus, the below 
+recommendations all assume that the human driver of the vehicle will be employed by, or 
+otherwise the agent of, a business or some other institution engaged in testing and will only be 
+using the self-driving vehicle in that capacity. 
+The agency is not aware of any systems intended for wide scale deployment currently under 
+development for use in motor vehicles that are capable of Level 4 automation. As we stated 
+previously, very few Level 3 automated systems exist and the systems that do exist are still at the 
+earlier stages of testing/development. Because Level 4 automated systems are not yet in 
+existence and the technical specifications for Level 3 automated systems are still in flux, the 
+agency believes that regulation of the technical performance of automated vehicles is premature 
+at this time. While NHTSA’s authority, expertise, and mandate is to establish uniform, national 
+standards needed for vehicle safety, the agency recognizes that premature regulation can run the 
+risk of putting the brakes on the evolution toward increasingly better vehicle safety technologies. 
+While the agency does not believe that self-driving vehicles are currently ready to be driven on 
+public roads for purposes other than testing, the agency would like to emphasize that it is 
+encouraged by innovations in automated driving and their potential to transform our roadways.
+The agency is confident that the development and testing of Level 3 automated systems will 
+provide answers to many of the technical and human factors questions presented by the 
+technology.
+NHTSA has decades of experience in matters of highway safety and vehicle safety, including 
+issues related to driver licensing and vehicle safety standards.  NHTSA also has extensively 
+studied and exercised its regulatory authority over various aspects of vehicle automation and has 
+11
+closely observed recent developments in self-driving technologies, including in-depth 
+discussions with developers of those technologies and direct experience with several of the 
+vehicles under development.  Based on all of this, and knowing that some states are anxious for 
+guidance on how to proceed with regard to self-driving vehicles, NHTSA offers the 
+recommendations below."
+DRIVER QUALIFICATIONS,Description,"Ensure that the Driver Understands How to Operate a Self-Driving Vehicle Safely
+•  A driver licensing program should provide for driver’s license endorsements (or separate 
+driver’s licenses) that authorize the operation of self-driving vehicles. 
+•  The issuance of a driver’s license endorsement (or separate driver’s license) to a person 
+should be conditioned upon certain prerequisites, such as that person’s passage of a test
+concerning the safe operation of a self-driving vehicle and presentation of a certification 
+by a manufacturer of self-driving vehicles (or the manufacturer’s designated 
+representative) that the person has successfully completed a training course provided by 
+that manufacturer (or representative), or a certification by that manufacturer (or 
+representative) that the person has operated a self-driving vehicle for a certain minimum 
+number of hours.  As used here, “manufacturer” includes a company that alters a vehicle 
+manufactured originally by another company in order to give it self-driving capability. 
+•  The training course should be submitted to the state agency that issues driving licenses 
+for approval prior to the taking of that course by any person seeking a driver’s license 
+endorsement certification. The course should include providing an understanding of the 
+basic operation and limits of self-driving vehicles, and knowledge of how to resume 
+control of such a vehicle in the event that it cannot continue to operate automatically."
+MINIMIZING RISKS TO OTHER ROAD USERS,Description,"Ensure that On-road Testing of Self-driving Vehicles Minimizes Risks to Other Road 
+Users
+•  Any state establishing regulations for self-driving vehicle testing should include 
+provisions to ensure that businesses testing such vehicles conduct their testing in a way 
+that minimizes risks to other road users, including provisions such as:
+o  Requiring businesses to certify that the vehicle has already operated for a certain 
+number of miles in self-driving mode without incident before businesses seeking 
+the license can test the vehicle on public roads.
+o  Requiring these businesses to submit data from previous testing involving the 
+technology. 
+o  Requiring businesses to submit a plan to the state regulatory body describing how 
+the business plans to minimize safety risks to other road users. The plan could 
+include training for test drivers employed by the business seeking to conduct the 
+12
+testing, fail safes in the design of the prototype automated vehicle, and/or aspects 
+of the testing plan designed to ensure that risks to other road users are minimized.
+•  NHTSA strongly recommends that states require that a properly licensed driver be seated 
+in the driver’s seat and ready to take control of the vehicle while the vehicle is operating 
+in self-driving mode on public roads."
+TESTING OPERATION LIMITING CONDITIONS,Description,"Limit Testing Operations to Roadway, Traffic and Environmental Conditions Suitable
+for the Capabilities of the Tested Self-Driving Vehicles 
+•  States should require that, as part of their testing plan, self-driving vehicle manufacturers 
+inform the state of the operating conditions in which they wish to test. Manufacturers 
+wishing to test self-driving vehicles should be required to supply states with test data or 
+other information to demonstrate that their self-driving vehicles are capable of operating 
+in these conditions with limited driver intervention.
+•  States are encouraged to consider appropriate limitations on the conditions in which a 
+vehicle may be operated in self-driving mode. States are encouraged to tailor their 
+regulations governing self-driving vehicle testing to limit the use of the self-driving mode 
+to conditions conducive to safe operation in that mode. 
+•  Regulations governing self-driving vehicle testing could limit testing to the operating 
+conditions for which the self-driving system is specifically designed such as driving on a 
+limited access highway. Likewise, depending on the self-driving vehicle, regulations
+could limit testing of the self-driving vehicle to roads in only certain geographical 
+locations, e.g., those known for having light traffic or for having heavy traffic at low 
+travel speeds. "
+REPORTING REQUIREMENTS FOR MONITORING,Description,"Establish Reporting Requirements to Monitor the Performance of Self-Driving 
+Technology during Testing
+•  To expand the body of data and support research concerning self-driving vehicles, states 
+are encouraged to require businesses testing self-driving vehicles to submit to the state 
+certain information, including:
+o  instances in which a self-driving vehicle, while operating in or transitioning out of 
+self-driving mode, is involved in a crash or near crash; and 
+o  incidents in which the driver of one of their self-driving vehicles is prompted by 
+the vehicle to take control of the vehicle while it is operating in the self-driving
+mode because of a failure of the automated system or the inability of the 
+automated system to function in certain conditions."
+INTRODUCTION,Description,"NHTSA does not recommend that states attempt to establish safety standards for self-driving 
+vehicle technologies, which are in the early stages of development. We believe there are a 
+number of technological issues as well as human performance issues that must be addressed for 
+self-driving vehicles. Particularly in light of the rapid evolution and wide variations in selfdriving technologies, we do not believe that detailed regulation of these technologies is feasible 
+13
+at this time at the federal or state level. However, until such time as NHTSA has developed 
+vehicle safety standards pertinent to self-driving technologies, states may want to ensure that 
+self-driving test vehicles in their states adhere to certain basic principles."
+TRANSITIONING BETWEEN DRIVING CONTROL MODES,Description,"Ensure that the Process for Transitioning from Self-Driving Mode to Driver Control is 
+Safe, Simple, and Timely 
+•  During the testing phase of the development of self-driving vehicles, a driver familiar 
+with the particular vehicle’s automated systems is necessary to ensure that a failure of the 
+automated system or the occurrence of conditions in which the automated system is not 
+intended to operate does not put other road users at risk. The driver must be able to 
+quickly and easily retake control of the vehicle from the automated system.
+•  A regulation may require that the driver be able to retake control of the test vehicle by an 
+immediately over-riding, relatively simple, and non-distracting method such as pressing a 
+button located within the driver’s reach. 
+•  Further, the automated functions of a test vehicle should defer to the driver’s input by 
+allowing the driver to retake control by using the brakes, the accelerator pedal, or the 
+steering wheel. 
+•  The self-driving vehicle should alert the driver when the driver must take control of the 
+vehicle because the automated system cannot operate due to road conditions, 
+environmental conditions, a malfunction, or any other condition or circumstance that 
+would require manual driving for safe operation. "
+NOTIFICATION CAPABILITY DURING MALFUNCTIONING,Description,"Self-Driving Test Vehicles Should Have the Capability of Detecting, Recording, and 
+Informing the Driver that the System of Automated Technologies has Malfunctioned
+•  Self-driving test vehicles operating on the road should have the capability of detecting 
+that their automated vehicle technologies have malfunctioned or are operating in a 
+degraded state, and informing the driver in a way that enables the driver to regain proper 
+control of the vehicle. 
+•  Self-driving test vehicles should have the capability of recording the occurrence of such 
+malfunctions, degradations, or failures in a way that can be used to establish the cause of 
+any such malfunction, degradation and control failure."
+COMPLIANCE WITH FEDERAL SAFETY FEATURES/SYSTEMS,Description,"Ensure that Installation and Operation of any Self-Driving Vehicle Technologies Does 
+not Disable any Federally Required Safety Features or Systems
+•  Any regulation that allows for the operation of self-driving vehicles on public roads
+should ensure that entities installing automated technology in vehicles do not disable 
+federally required safety systems.
+•  Federal law prohibits manufacturers of motor vehicles, dealers and motor vehicle repair 
+businesses from making inoperative any federally required safety system. 
+•  The installation of self-driving technologies should not degrade the performance of any 
+of those federally required systems or the overall safety of the vehicle.  
+14
+•  States should consider requiring businesses offering self-driving vehicles for operation 
+within their states to certify that they have not made any federally-required safety devices 
+inoperative."
+INFORMATION RECORDING FROM CRASH/LOSS OF CONTROL,Description,"Ensure that Self-Driving Test Vehicles Record Information about the Status of the 
+Automated Control Technologies in the Event of a Crash or Loss of Vehicle Control
+•  Self-driving test vehicles should record data from the vehicle’s sensors, including sensors 
+monitoring and diagnosing the performance of the automated vehicle technologies, in the 
+event of a crash, or other significant loss of vehicle control. In addition to recording all 
+the information from the sensors for the vehicle’s automated technologies, the recording 
+should note whether the automated technology system was in control of the vehicle at the 
+time of the crash. 
+•  Any regulation that allows for the operation of self-driving vehicles for testing purposes 
+should also consider ensuring that the vehicle owner make available to the state all data 
+recorded by the vehicle’s event data recorder in the event of a crash."
+OPERATION FOR PURPOSES OTHER THAN TESTING,Description,"NHTSA does not recommend that states authorize the operation of self-driving vehicles for 
+purposes other than testing at this time. We believe there are a number of technological issues as 
+well as human performance issues that must be addressed before self-driving vehicles can be 
+made widely available.  Self-driving vehicle technology is not yet at the stage of sophistication 
+or demonstrated safety capability that it should be authorized for use by members of the public 
+for general driving purposes. Should a state nevertheless decide to permit such non-testing 
+operation of self-driving vehicles, at a minimum the state should require that a properly licensed 
+driver (i.e., one licensed to drive self-driving vehicles) be seated in the driver’s seat and be 
+available at all times in order to operate the vehicle in situations in which the automated
+technology is not able to safely control the vehicle. As innovation in this area continues and the 
+maturity of self-driving technology increases, we will reconsider our present position on this 
+issue."
+CONNECTICUT,Description,"HOUSE BILL HB 6344 (COMMITTEE REVIEW): Expressly allows for use of autonomous vehicles for testing purposes, directs department of motor vehicles to promulgate regulations concerning autonomous vehicles."
+DISTRICT OF COLUMBIA,Description,"BILL B19-0931 (ENACTED): Defines ""autonomous vehicle” as ""a vehicle capable of navigating District roadways and interpreting traffic-control devices without a driver actively operating any of the vehicle’s control systems,"" requires a human driver ""prepared to take control of the autonomous vehicle at any moment,"" restricts conversion to recent vehicles, and addresses liability of the original manufacturer of a converted vehicle. Final version removed previous provisions requiring autonomous vehicles to operate on alternative fuels and imposing a vehicle-miles-traveled tax in lieu of DC motor fuel tax. Passed Congressional review (April 2013).
+ADMINISTRATIVE AGENCY (DEPARTMENT OF MOTOR VEHICLES): Regulations proposed April 4, 2014.[10] Final rulemaking action to adopt rules possible beginning May 4, 2014.
+"
+MARYLAND,Description,"SENATE BILL SB 126 (UNFAVORABLE REPORT FROM COMMITTEE): Establishes a task force to study issues related to ""self-driving vehicles"" with a report due to the governor and general assembly on or before January 1, 2018.
+HOUSE BILL HB 172 (UNFAVORABLE REPORT FROM COMMITTEE): Establishes a task force to study issues related to ""self-driving vehicles"" with a report due to the governor and general assembly on or before January 2017.
+SENATE BILL SB 778 (UNFAVORABLE REPORT FROM COMMITTEE): Establishes a task force to study issues related to ""self-driving vehicles"" with a report due to the governor and general assembly on or before January 2017.
+HOUSE BILL HB 538 (UNFAVORABLE REPORT FROM COMMITTEE): Establishes a task force to study issues related to ""self-driving vehicles"" with a report due to the governor and general assembly on or before January 2017.
+"
+MASSACHUSSETTS,Description,"SENATE BILL SB 1841 (COMMITTEE REVIEW)
+HOUSE BILL HB 2977 (COMMITTEE REVIEW)
+HOUSE BILL HB 3369 (COMMITTEE REVIEW): Nearly identical to Florida's statute (with report due by February 2015).
+"
+NEW HAMPSHIRE,Description,"HOUSE BILL HB 444 (INEXPEDIENT TO LEGISLATE): Establishes a committee of legislators ""to study the use of autonomous vehicles in New Hampshire"" and instructs the committee to deliver a report by November 1, 2013."
+NEW JERSEY,Description,"HOUSE BILL A 851 (COMMITTEE REVIEW): Directs MVC to establish driver's license endorsement for autonomous vehicles.
+SENATE BILL S 343 (COMMITTEE REVIEW): Defines ""artificial intelligence,"" ""autonomous mode,"" ""autonomous vehicle,"" and ""sensors,"" directs state MVC to establish a driver's license endorsement for the operation of autonomous vehicles, and directs the head of the state MVC to adopt regulations authorizing the operation of autonomous vehicles.
+HOUSE BILL A 1326 / SENATE BILL S 734 (COMMITTEE REVIEW): Defines ""artificial intelligence,"" ""autonomous mode,"" ""autonomous vehicle,"" and ""sensors,"" directs state MVC to establish a driver's license endorsement for the operation of autonomous vehicles, and directs the head of the state MVC to adopt regulations authorizing the operation of autonomous vehicles.
+HOUSE BILL A 2757 (COMMITTEE REVIEW): Defines ""autonomous vehicle"" and directs state MVC to adopt rules for license endorsement and for operation, including insurance, safety standards, and testing. Identical to NJ A3020.
+HOUSE BILL A 3020 (COMMITTEE REVIEW): Defines ""autonomous vehicle"" and directs state MVC to adopt rules for license endorsement and for operation, including insurance, safety standards, and testing. Identical to NJ A2757.
+"
+NEW YORK,Description,"HOUSE BILL A 31 (COMMITTEE REVIEW)
+HOUSE BILL A 7391 / SENATE BILL S 4912 (COMMITTEE REVIEW): Defines ""autonomous vehicles,"" establishes general requirements for autonomous vehicles, expressly permits their operation and testing under certain conditions, addresses liability of the original manufacturer of a vehicle converted by a third party into an autonomous vehicle, and directs the commissioner of motor vehicles to study the operation and testing of autonomous vehicles and report his or her findings, including recommendations and legislative proposals, by February 12, 2015.
+"
+VIRGINIA,Description,HOUSE BILL HB 1372 (COMMITTEE REVIEW)
+ALABAMA,Description,SENATE BILL SB 178 (COMMITTEE REVIEW)
+FLORIDA,Description,"HOUSE BILL HB 1207 (ENACTED): As wholly amended, defines ""autonomous technology"" and ""autonomous vehicle,"" ""finds that the state does not prohibit or specifically regulate the testing or operation of autonomous technology in motor vehicles on public roads,"" specifies that ""[a] person who possesses a valid driver license may operate an autonomous vehicle in autonomous mode,"" addresses liability of the original manufacturer of a vehicle on which a third party has installed autonomous technology, establishes certain conditions under which an autonomous vehicle may be tested, and directs state DHSMV to prepare specific report for the legislature by February 2014. 
+SENATE BILL SB 52 (ENACTED): Bans texting but exempts operators of autonomous vehicles operating in autonomous mode.
+SENATE BILL SB 1392 (COMMITTEE REVIEW)
+SENATE BILL SB 1394 (COMMITTEE REVIEW)
+SENATE BILL SB 1272 (COMMITTEE REVIEW)
+SENATE BILL SB 1768 (TABLED FOR HB 1207): Amended with the text of, and laid on table in favor of, CS/HB 1207.
+"
+GEORGIA,Description,"SENATE BILL SB 113 (RECOMMITTED)
+HOUSE RESOLUTION HR 1265 (PASSED): Establishes a Georgia House study committee on autonomous vehicle technology.
+SENATE BILL SB 369 (SECOND READING)
+"
+MISSOURI,Description,HOUSE BILL HB 924 (COMMITTEE REVIEW) 
+NORTH CAROLINA,Description,"HOUSE BILL HB 782 / SENATE BILL SB 600 (PASSED SENATE): Directs DMV to study the potential implementation of ""autonomous vehicle technology"" on state roads."
+SOUTH CAROLINA,Description,"HOUSE BILL HB 4621 (COMMITTEE REVIEW)
+HOUSE BILL HB 4015 (COMMITTEE REVIEW): Defines ""autonomous technology,"" ""autonomous vehicle,"" ""operator,"" and ""manufacturer,"" expressly permits testing of autonomous vehicles under specified conditions by certain parties, requires manufacturers to apply to and receive approval from the state DMV before operating autonomous vehicles on public highways, establishes minimum manufacturer certifications for approval, establishes requirements for data recording and disclosure, and directs the state DMV to adopt regulations by January 1, 2015.
+"
+TENNESSEE,Description,"HOUSE BILL HB 616 / SENATE BILL SB 598 (ENACTED): Prohibits local governments from prohibiting the use of a vehicle solely on the basis of it being equipped with autonomous technology if the vehicle otherwise complies with applicable safety regulations, defines ""autonomous technology"" as technology ""that has the capability to drive [a] motor vehicle without the active physical control or monitoring by a human operator.""
+HOUSE BILL HB 1564 / SENATE BILL SB 1561 (COMMITTEE REVIEW): Establishes certification for testing, operating, or selling autonomous vehicles and creates a per mile tax structure.
+"
+ILLINOIS,Description,HOUSE BILL HB 3136 (COMMITTEE REVIEW)
+MICHIGAN,Description,"SENATE BILL SB 0169 (ENACTED): Defines ""automated technology,"" ""automated vehicle,"" ""automated mode,"" ""upfitter,"" expressly permits testing of automated vehicles by certain parties under certain conditions, defines operator, addresses liability of the original manufacturer of a vehicle on which a third party has installed an automated system, directs state DOT with SOS to submit report by February 1, 2016.
+SENATE BILL SB 0663 (ENACTED): Declares that the original manufacturer of a vehicle is not liable for damages resulting from another person's conversion or attempted conversion of the vehicle into an automated motor vehicle, or the modification of installed equipment, unless the defect from which the damages resulted was present in the vehicle when it was manufactured. Similarly addresses liability of subcomponent system producers for equipment installed by those producers to convert vehicles into automated motor vehicles.
+"
+MINNESOTA,Description,"HOUSE BILL HF 1416 (COMMITTEE REVIEW): Directs the commissioner of transportation to ""evaluate policies and develop a proposal for legislation governing regulation of autonomous vehicles"" by January 31, 2014.
+HOUSE BILL HF 1580 / SENATE BILL SF 1270 (COMMITTEE REVIEW): Directs the commissioner of transportation to ""evaluate policies and develop a proposal for legislation governing regulation of autonomous vehicles"" by January 31, 2014.
+"
+NORTH DAKOTA,Description,HOUSE BILL HB 1065 (ENACTED): Establishes a legislative management study of automated vehicles.
+SOUTH DAKOTA,Description,SENATE BILL SB 139 (TABLED)
+WISCONSIN,Description,"SENATE BILL SB 80 (COMMITTEE REVIEW): Defines ""autonomous vehicle,"" ""autonomous technology,"" and ""autonomous mode,"" specifies certain conditions for the testing and operation of such vehicles (including the presence of a human operator), and contemplates rulemaking by the state DOT."
+ARIZONA,Description,"HOUSE BILL HB 2679 (FAILED TRANSPORTATION COMMITTEE): Defines ""autonomous vehicle"" and directs state DOT to adopt rules for license endorsement and for operation, including insurance, safety standards, and testing.
+HOUSE BILL HB 2167 (COMMITTEE REVIEW): Similar to Florida's statute. DOT report due by April 1, 2015.
+STATE EXECUTIVE ORDER 2015-09: Directs state agencies to act to support the testing and operation of automated vehicles on public roads, authorizes university pilot programs, and establishes an oversight committee.
+"
+LOUSIANA,Description,"HOUSE BILL HB 937 (COMMITTEE REVIEW): Authorizes the operation of autonomous motor vehicles.
+HOUSE BILL HB 938 (COMMITTEE REVIEW): Authorizes the research and testing of autonomous vehicles.
+"
+OKLAHOMA,Description,"HOUSE BILL HB 3007 (COMMITTEE REVIEW): Defines ""autonomous vehicle"" and directs state DPS to to adopt rules for license endorsement and for operation, including insurance, safety standards, and testing."
+TEXAS,Description,"HOUSE BILL HB 4194 (COMMITTEE REVIEW)
+HOUSE BILL HB 3690 (COMMITTEE REVIEW)
+SENATE BILL SB 1167 (COMMITTEE REVIEW)
+HOUSE BILL HB 933 (COMMITTEE REVIEW)
+HOUSE BILL HB 2932 (COMMITTEE REVIEW): Defines ""autonomous motor vehicle,"" ""autonomous technology,"" and ""operator,"" requires operator to be licensed, and directs the ""department"" to ""adopt rules authorizing"" and regulating ""the operation of autonomous motor vehicles.""
+"
+COLORADO,Description,"SENATE BILL SB 13-016 (INDEFINITELY POSTPONED): Defines ""drive"" and redefines ""driver"" in the vehicle code, establishes conditions under which a ""person may use a guidance system to drive a motor vehicle,"" permits the use of a wireless telephone when using such a guidance system, provides that ""[t]he driver is responsible for any damage caused by a motor vehicle being driven by means of a guidance system to the same degree as if the driver were manually driving the vehicle,"" eliminates following distance restrictions for a vehicle being so driven, and directs the ""department"" [of revenue or of transportation?] and the state patrol to submit a joint report by August 30, 2018."
+IDAHO,Description,SENATE BILL SB 1108 (PASSED SENATE)
+NEVADA,Description,"HOUSE BILL AB 511 (ENACTED): Defines ""autonomous vehicle"" and directs state DMV to adopt rules for license endorsement and for operation, including insurance, safety standards, and testing.
+SENATE BILL SB 140 (ENACTED): Permits the use of handheld wireless communications devices in vehicles that are lawfully operating autonomously.
+SENATE BILL AB 313 (ENACTED): Amends Nevada's autonomous driving statute to, inter alia, (1) incorporate and potentially modify certain rules promulgated by the DMV, (2) addresses liability of the original manufacturer of a vehicle on which a third party has installed autonomous technology, and (3) add ""except in case of emergency"" to the statement ""that a person is not required to actively drive an autonomous vehicle.""
+ADMINISTRATIVE AGENCY (DEPARTMENT OF MOTOR VEHICLES R084-11): Regulation took effect on March 1, 2012. Further defines ""autonomous vehicle,"" establishes a special driver's license endorsement, and specifies requirements for testing, certification, operation, and safety. See Nevada DMV's autonomous vehicles website.
+"
+UTAH,Description,"HOUSE BILL HB 373 (ENACTED): Authorizes the department of transportation to conduct a connected vehicle testing program.
+HOUSE BILL HB 280 (COMMITTEE REVIEW)
+"
+CALIFORNIA,Description,"SENATE BILL SB 1298 (ENACTED): As amended, defines ""autonomous technology,"" ""autonomous vehicle,"" and ""operator""; finds that the state ""presently does not prohibit or specifically regulate the operation of autonomous vehicles""; requires rulemaking before 2015; permits current operation under certain conditions; imposes additional oversight on the operation of vehicles without a human in the driver's seat; and requires that the ""manufacturer of the autonomous technology installed on a vehicle shall provide a written disclosure to the purchaser of an autonomous vehicle that describes what information is collected by the autonomous technology equipped on the vehicle."" Recent amendment struck previous language stating ""the intent of the Legislature that current law governing the conversion of vehicles originally manufactured by a third party shall control issues of liability arising from the operation of the autonomous vehicle if that vehicle was converted by an autonomous technology manufacturer.""
+SENATE BILL SB 431 (PASSED): Amends existing law on following distance to allow for driver-assistive truck platooning.
+ASSEMBLY BILL AB 2682 (COMMITTEE REVIEW)
+ASSEMBLY BILL AB 2415 (COMMITTEE REVIEW)
+ASSEMBLY BILL AB 1592 (COMMITTEE REVIEW): Authorizes the Contra Costa Transportation Authority to conduct a pilot project testing autonomous vehicles not equipped with steering wheels, brake pedals, accelerators, or operators inside, at specified locations and speeds under 35 miles per hour.
+ASSEMBLY BILL AB 1164 (COMMITTEE REVIEW): Amends existing law addressing autonomous vehicles.
+ASSEMBLY BILL AB 2258 (COMMITTEE REVIEW): Authorizes the City of Lancaster to research and develop autonomous public buses.
+ADMINISTRATIVE AGENCY (DEPARTMENT OF MOTOR VEHICLES): Regulations proposed November 29, 2013.[6] Modification to proposed regulations proposed March 6, 2014.[7] Regulations for testing by manufacturers on public roadways adopted May 19, 2014, effective September 16, 2014.[8] Draft deployment regulations were issued December 16, 2015.[9] Public workshops are scheduled for January 28, 2016 and February 2, 2016.
+"
+HAWAII,Description,"HOUSE BILL HB 2687 (COMMITTEE REVIEW)
+HOUSE BILL HB 1458 (COMMITTEE RECOMMENDATION TO DEFER)
+HOUSE BILL HB 632 (COMMITTEE REVIEW)
+HOUSE BILL HB 2420 (COMMITTEE REVIEW)
+HOUSE BILL HB 1461 (COMMITTEE REVIEW): Seeks to ""authorize, for testing purposes, the operation of autonomous vehicles,"" defines ""autonomous technology,"" ""autonomous vehicle,"" ""guided operator"" (for testing purposes), and ""manufacturer,"" requires manufacturers to apply before testing autonomous vehicles on public roads, establishes conditions for testing, establishes certain offenses, establishes conditions for operating autonomous vehicles, addresses liability of the original manufacturer of a vehicle on which a third party has installed autonomous technology, exempts a nonreckless guided operator from liability, and instructs the department of motor vehicles to (1) issue rules for testing by January 2, 2015 and (2) provide an annual report to the legislature.
+HOUSE BILL HB 2238 (SUBSTITUTED): Amended to the exclusion of all autonomous driving provisions (which previously defined ""autonomous motor vehicle"" and directed state transportation director to adopt rules for license endorsement and for operation, including insurance, safety standards, and testing). See also HR 163/HCR 212
+HOUSE RESOLUTION HR 163 / HOUSE CONCURRENT RESOLUTION HCR 212 (COMMITTEE REVIEW): Asks state DOT to review law and policy related to ""driverless cars"" and directs it to provide findings and legislative suggestions by 2013. Note that ""HCR"" is a House Concurrent Resolution.
+"
+OREGON,Description,"HOUSE BILL HB 2428 (COMMITTEE REVIEW): Defines ""autonomous system,"" ""autonomous vehicle,"" and ""manufacturer,"" establishes application procedure and conditions for testing of autonomous vehicles, directs the department of motor vehicles to adopt rules for testing, establishes requirements (similar to California's) for data recording and disclosure, addresses liability of the original manufacturer of a vehicle on which a third party has installed an autonomous system.
+SENATE BILL SB 620 (COMMITTEE REVIEW): Defines ""autonomous system,"" ""autonomous vehicle,"" and ""manufacturer,"" establishes certification for testing and selling of autonomous vehicles, directs the department of transportation to adopt rules for testing, establishes requirements for testing and operation, including data recording and disclosure, addresses liability of the original manufacturer of a vehicle on which a third party has installed an autonomous system.
+"
+WASHINGTON,Description,"HOUSE BILL HB 2106 (REINTRODUCED)
+HOUSE BILL HB 1439 (COMMITTEE REVIEW): Defines ""autonomous vehicle"" and ""manufacturer of an autonomous vehicle,"" requires certification of vehicles for testing, directs the state patrol to adopt rules for such testing, including the rule that a ""licensed driver is legally responsible for the autonomous vehicle for traffic infractions and criminal offenses in the same manner as a driver of a nonautonomous vehicle,"" and ""does not prohibit ... operation and testing"" before the adoption of those rules.
+HOUSE BILL HB 1649 (COMMITTEE REVIEW): Defines ""autonomous technology,"" establishes requirements for testing, establishes general requirements for vehicles controlled by autonomous technology, and directs the department of licensing to ""review statutes and rules regarding autonomous vehicles and report ... on June 30, 2026.""
+"

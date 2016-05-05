@@ -12,8 +12,8 @@ angular.module('kishoreWebApp', [
   'validation.match'
 ])
   .config(function ($stateProvider, $urlRouterProvider, $locationProvider, $httpProvider) {
-    //$urlRouterProvider
-    //  .otherwise('/');
+    $urlRouterProvider
+      .otherwise('/');
     $locationProvider.html5Mode(true);
   })
   .run(function ($rootScope, $location, editableOptions) {
@@ -36,4 +36,9 @@ angular.module('kishoreWebApp', [
       "showMethod": "fadeIn",
       "hideMethod": "fadeOut"
     }
+
+    $rootScope.$on('$stateChangeStart', function (event, next) {
+      $location.path('/');
+    });
   });
+

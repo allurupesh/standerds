@@ -34,9 +34,9 @@ type Config struct {
 }
 
 func initialize() (*Config, error) {
-	inputB := flag.String("inputB", "", "the node file to ingest")
-	inputC := flag.String("inputC", "", "the content file to ingest")
-	output := flag.String("output", "", "the file stream to send output to")
+	inputB := flag.String("inputB", "data/physical_b.csv", "the node file to ingest")
+	inputC := flag.String("inputC", "data/physical_c.csv", "the content file to ingest")
+	output := flag.String("output", "data/physical_output.json", "the file stream to send output to")
 	printTree := flag.Bool("print", false, "print the parsed tree to stdout")
 	flag.Parse()
 	outputFile := os.Stdout
