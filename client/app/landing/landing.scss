@@ -17,7 +17,7 @@ h1, h3 {
   height:100%;
   margin:0;
   width:100%;
-
+  overflow:auto;
 }
 
 .sample-tree-wrapper{
@@ -103,6 +103,7 @@ h1, h3 {
   margin-right: 20px;
   color: white;
   border: 2px solid #efefef;
+  min-width: 300px;
   background: linear-gradient(-270deg, #FFA07A, #e67e22);
   .topic-tab-text-wrapper{
     .topic-tab-text{
