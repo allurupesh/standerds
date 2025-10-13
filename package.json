@@ -1,5 +1,5 @@
 {
-  "name": "kishore-web",
+  "name": "test",
   "version": "0.0.0",
   "main": "server/app.js",
   "dependencies": {
@@ -85,5 +85,8 @@
     "test": "grunt test",
     "update-webdriver": "node node_modules/grunt-protractor-runner/node_modules/protractor/bin/webdriver-manager update"
   },
-  "private": true
+  "private": true,
+  "author": "",
+  "license": "ISC",
+  "description": ""
 }
