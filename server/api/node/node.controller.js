@@ -6,30 +6,31 @@ var Content = require('../content/content.model');
 var ContentType = require('../contentType/contentType.model')
 
 // Get list of nodes
-exports.index = function(req, res) {
-  var query = Node.find()
+exports.index = async function(req, res) {
+  try {
+    var query = Node.find();
 
-  if(req.query.hasOwnProperty("parentId")){
-    if(!req.query.parentId){
-      req.query.parentId = null
+    if (req.query.hasOwnProperty("parentId")) {
+      if (!req.query.parentId) {
+        req.query.parentId = null;
+      }
+
+      console.log("Searching for nodes where parentId = " + req.query.parentId);
+      query = query.where("parentId").equals(req.query.parentId);
     }
 
-    console.log("Searching for nodes where parentId = " + req.query.parentId)
-    query = query.where("parentId").equals(req.query.parentId)
-  }
+    if (req.query.hasOwnProperty("sortBy")) {
+      //TODO: throw errors if sortBy is invalid
+      query = query.sort(req.query.name);
+    }
 
-  if(req.query.hasOwnProperty("sortBy")){
-    //TODO: throw errors if sortBy is invalid
-
-    query = query.sort(req.query.name)
-  }
-
-  query.exec(function(err, nodes){
-    if(err) { return handleError(res, err); }
-
-    console.log("Found " + nodes.length + " nodes")
+    const nodes = await query.exec();
+    
+    console.log("Found " + nodes.length + " nodes");
     return res.json(200, nodes);
-  })
+  } catch (err) {
+    return handleError(res, err);
+  }
 };
 
 // Get a single node
